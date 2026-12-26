@@ -787,27 +787,27 @@ The Tank can take heavy damage, survive a lot of abuse, and deal a good amount o
 | Unarmed Damage | 1d6 + 3 |
 
 ## Trickster
-The Trickster has a wide arsenal of jinxes and is quite agile.
+The Trickster has a specialized arsenal of spells and is quite agile.
 
 | Attribute | Value | Modifier |
 | :---: | :---: | :---: |
 | Agility | 9 | +3 |
 | Strength | 2 | +0 |
 | Resilience | 9 | +3 |
-| Willpower | 6 | +2 |
+| Willpower | 9 | +3 |
 | Charisma | 6 | +2 |
-| Knowledge | 9 | +3 |
+| Knowledge | 6 | +2 |
 | Intuition | 6 | +2 |
 | Grit | 9 | +3 |
 
 **Competence:**
-- Composure
+- Channelling
 - Covertness
 - Deceit
 - Magic
-- Mobility
 - Occultism
 - Precision
+- Stealth
 
 **Armor.** Light \
 **Weapon.** 2 Tiny Blades \
@@ -819,7 +819,7 @@ The Trickster has a wide arsenal of jinxes and is quite agile.
 | Defense Rank | 10 |
 | Speed | 6 |
 | Stamina | 6 |
-| Known Spells | 9 |
+| Known Spells | 6 |
 | Spell Range | 8 |
 | Unarmed Damage | 0 |
 
@@ -827,9 +827,6 @@ The Trickster has a wide arsenal of jinxes and is quite agile.
 - Befuddle
 - Blink
 - Flicker
-- Frostbite
+- Invisibility
 - Lesser Conjuration
-- Minor Telkinesis
-- Snatch
-- Stumble
-- Whisper
+- Transform
