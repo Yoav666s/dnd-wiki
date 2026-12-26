@@ -827,6 +827,6 @@ The Trickster has a specialized arsenal of spells and is quite agile.
 - Befuddle
 - Blink
 - Flicker
+- Fumble
 - Invisibility
-- Lesser Conjuration
 - Transform
