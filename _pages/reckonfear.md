@@ -394,7 +394,7 @@ The following is a list of weapon categories. You can choose any weapon that fit
 
 | Category | Damage | Damage Type | Properties | Examples |
 |  :---: | :---: | :---: | :---: | :---: |
-| Hand Crossbow | 1d6 + AGI mod | Puncture | Light, Precision, Reload | Hunting crossbow |
+| Small Crossbow | 1d6 + AGI mod | Puncture | Light, Precision, Reload | Hand crossbow |
 | Tiny Blade | 1d4 + AGI mod | Gash or Puncture | Concealable, Light, Precision, Small | Dagger, stiletto |
 | Tiny Firearm | 1d10 + AGI mod | Puncture | Concealable, Light, Precision, Reload, Small | Derringer, pocket pistol |
 | Light Blade | 1d6 + AGI mod | Gash or Puncture | Light, Precision | Rapier, short sword. |
@@ -451,7 +451,7 @@ Shields are an uncommon sight in the Reckonfear universe, but they are highly ef
 
 **Maximum Increase.** A shield cannot increase your DR or DTs to be higher than 12.
 
-**Actions with a Buckler.** You can reload a weapon with the Reload Property while holding a Buckler, and you can cast a spell while holding a Buckler even if your other hand is occupied.
+**Actions with a Small Shield.** You can reload a weapon with the Reload Property while holding a Small Shield, and you can cast a spell while holding a Small Shield even if your other hand is occupied.
 
 # Character Progression
 In Reckonfear, Associates progress through Milestones Leveling. When an Associate levels up the player can choose between gaining 4 points to distribute to their attributes (according to Point Buy rules), or gain 2 points and Competence in a new skill. Unspent points can be saved up for later levels.
