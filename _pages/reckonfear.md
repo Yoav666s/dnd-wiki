@@ -202,7 +202,7 @@ There is a number of things you can do that don't count as a full action, detail
 
 **Offhand Attack.** If you took the Attack action and made at least one attack with a Light weapon, you can make one offhand attack with a different Light weapon you're holding as a Sleight. Alternatively, if you took the Attack action and made at least one Unarmed attack, you can make an extra Unarmed attack with your other hand.
 
-**Sprint.** Make a Mobility check with Inverse Difficulty based on your Resilience modifier. On success, double your speed. On failure, increase your speed by your Agility modifier.
+**Sprint.** Make a Mobility check with Inverse Difficulty based on your Resilience modifier. On a success, double your speed. On failure, increase your speed by your Agility modifier. On a critical success, triple your speed. On a critical failure, increase your speed by half your Agility modiifer.
 
 ## Special Actions
 There are special actions that don't require an Action or a Sleight. You can take one Special Action per turn.
@@ -423,7 +423,7 @@ The following is a list of the different weapon Properties and what they mean.
 
 **Reach.** Attacks with the weapon can target creatures within 2 squares or hexagons instead of 1.
 
-**Small.** The weapon is considered a small object. Holding it does not prevent spellcasting even if the other hand is also occupied.
+**Small.** The weapon is considered a small object. Holding it in one hand does not prevent spellcasting even if the other hand is also occupied, or using this hand to reload.
 
 **Two-Handed.** The weapon requires two unoccupied hands to wield.
 
