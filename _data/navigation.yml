@@ -2,6 +2,8 @@
 main:
   - title: "Adventures"
     url: /adventures/
+  - title: "Backgrounds"
+    url: /backgrounds/
   - title: "Classes"
     url: /classes/
   - title: "Feats"
