@@ -226,6 +226,10 @@ There are special actions that don't require an Action or a Sleight. You can tak
 ## Initiative
 The turn order in combat is determined by rolling initiative. To roll initiative, you can choose any die with a number of faces equal to or lower than your Grit Value (if you decide to roll at all). The number rolled is where you are on initiative order: whoever rolled highest goes first, and whoever rolled lowest (or didn't roll at all) goes last.
 
+**Head-to-head rolls.** If two or more characters roll the same number, they must each roll the same die again to decide who goes first on that initiative count. If the same number occurs again on more than one die, repeat this process.
+
+**Initiative count 0.** If multiple characters are in initiative count 0 (didn't roll at all), they must roll head-to-head using a d4.
+
 ## Physical Attacks
 When you take the attack action on your turn, you can attack a number of times equal to your Grit Modifier. When you make a physical attack, whether it be with a Precision weapon (like a rapier or a pistol) or with your Brawn (a hammer, a fist, or a kick) you roll with a DT based on the opponent's DR. Watch out, if your Grit modifier is 0, you can't attack at all!
 
