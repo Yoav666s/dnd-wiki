@@ -329,11 +329,11 @@ The following is a list of Incantations. You can't cast the same Incantation two
 
 **Blink.** As a Sleight, you translocate to an unoccupied square or hexagon within range.
 
-**Exhaust.** A creature you can see within range loses a number of Stamina Points equal to your Intuition Modifier.
-
 **Fire Bolt.** Make an attack against a creature you can see within range. On a hit, that creature takes 3d6 Fire damage and starts Burning. On a success with a cost, it takes half damage only. On a critical failure, you take 1d4 Fire damage.
 
 **Frostbite.** A layer of frost forms around a creature you can see within range. The target takes 2d8 Frost damage and the DT of every attack it makes is increased by 4 until the end of its next turn. On a success with a cost, it takes half damage only.
+
+**Leech.** A creature you can see within range takes Xd4 Withering damage and you regain half as many hit points (rounded down), where X is your Intuition modifier. On a success with a cost, it takes half damage only.
 
 **Propel.** You propel a small object within range to hit a target. Make an attack against a creature or object you can see within range. On a hit, both the target and the propelled object take 2d12 Blunt damage.
 
@@ -343,6 +343,8 @@ The following is a list of Incantations. You can't cast the same Incantation two
 The following is a list of Invocations. After you cast an Invocation, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure. You can't cast the same Invocation two turns in a row.
 
 **Conjuration.** You create a large or smaller inanimate object in an unoccupied space you can see within range. It looks completely ordinary, has no monetary value, and disappears after you finish a Rest or cast this spell again. Alternatively, you can conjure a weapon in your hands as a Sleight.
+
+**Exhaust.** A creature you can see within range loses a number of Stamina Points equal to your Intuition Modifier.
 
 **Fireball.** Make an attack against a creature you can see within range. On a hit, it takes Fire damage equal to 6d12 and starts Burning. On a success with a cost, it takes half damage only.
 
