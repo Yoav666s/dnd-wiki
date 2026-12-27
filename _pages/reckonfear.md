@@ -271,7 +271,7 @@ In the Reckonfear universe Magic is broadly illegal, but there are those who pra
 | Sorcery | +4 | An advanced spell that can only be cast once between Rests. |
 
 ## Adversarial Effects
-When you cast a spell with a negative effect on an unwilling (or unknowing) creature, that creature must succeed a Fortitude check contested by your Magic to resist the effect.
+When you cast a spell with a negative effect on an unwilling (or unknowing) creature, you must succeed a Magic check contested by that creature's Fortitude.
 
 The exception to this is spells which explicitly state that you make an attack. In that case, you make a Magic check with difficulty based on the opponent's DR, and you can roll a Competence Die if you need to.
 
