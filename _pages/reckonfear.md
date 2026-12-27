@@ -300,17 +300,17 @@ Unless stated otherwise, a continuous spell's duration ends when you take a Brea
 ## Jinxes
 The following is a list of Jinxes.
 
-**Barrier.** As a Sleight, you create a barrier of arcane energy to protect a creature you can see within range (or yourself). The creature's DR is increased by your Willpower Modifier (to a maximum of 12) until the end of its next turn.
+**Barrier.** As a Sleight, you create a barrier of arcane energy to protect a creature you can see within range (or yourself). The creature's DR is increased by your Intuition Modifier (to a maximum of 12) until the end of its next turn.
 
 **Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or both hands. While you hold a flame, Unarmed attacks you make with it deal an additional 1d4 Fire damage and cause the target to start Burning.
 
 **Flicker.** You become Invisible as an idle, illusory image of you appears in your space. You remain Invisible until the start of your next turn or until someone touches your illusion. When you become visible again, the illusion disappears and it will seem as if you had translocated to your current position.
 
-**Fumble.** As a Sleight, you increase the DT of the next check a creature you can see within range makes in the next minute by twice your Willpower Modifier to a maximum of 12.
+**Fumble.** As a Sleight, you increase the DT of the next check a creature you can see within range makes in the next minute by twice your Intuition Modifier to a maximum of 12.
 
-**Lesser Conjuration.** As a Sleight, you create a small inanimate object in your hand, such as a pen, a dagger, or a derringer. It looks and functions like a completely ordinary object, except for the fact that it's visibly magical. It has no monetary value and disappears after 1 minute or if you let go of it (no action required).
+**Lesser Conjuration.** As a Sleight, you create a small inanimate object in your hand, such as a pen, a dagger, or a loaded derringer. It looks and functions like a completely ordinary object, except for the fact that it's visibly magical. It has no monetary value and disappears after 1 minute or if you let go of it (no action required).
 
-**Minor Telekinesis.** As a Sleight, you manipulate a small object (such as a paperweight) or mechanism (such as an unlocked door handle). You can utilize it, topple it over, or move it to a place within range (possibly to your or another creature's hand). The object moves too slowly to deal damage unless you drop it a distance of 1 or more squares or hexagons as an Action; make an attack against the creature or object. On a hit, both the manipulated object and the target take 1d4 Blunt damage per square or hexagon. You can keep the object at a height equal to your Willpower modifier. Alternatively, as an Action, if you're competent in the Precision skill, you can operate a small Precision weapon (such as a pistol or a dagger) to make 1 attack. The Competence die you roll is based on your Willpower Value.
+**Minor Telekinesis.** As a Sleight, you manipulate a small object (such as a paperweight) or mechanism (such as an unlocked door handle). You can utilize it, topple it over, or move it to a place within range (possibly to your or another creature's hand). The object moves too slowly to deal damage unless you drop it a distance of 1 or more squares or hexagons as an Action; make an attack against the creature or object. On a hit, both the manipulated object and the target take 1d4 Blunt damage per square or hexagon. You can keep the object at a height equal to your Intuition modifier. Alternatively, as an Action, if you're competent in the Precision skill, you can operate a small Precision weapon (such as a pistol or a dagger) to make 1 attack. The Competence die you roll is based on your Willpower Value.
 
 **Puff of Smoke.** You create a puff of smoke that fills a sphere centered on you with a radius equal to your Spell Range. The smoke disperses at the start of your next turn. Every creature (including you) that enters the area or starts its turn there must succeed an Awareness check or become Blinded until the smoke is gone or it exists the area.
 
@@ -323,17 +323,17 @@ The following is a list of Jinxes.
 ## Incantations
 The following is a list of Incantations. You can't cast the same Incantation two turns in a row.
 
-**Arcane Missile.** Make an attack against a creature you can see within range. On a hit, that creature takes Xd4 Physical damage where X is your Willpower Modifier.
+**Arcane Missile.** Make an attack against a creature you can see within range. On a hit, that creature takes XdY Physical damage where X is your Intuition Modifier and Y is the largest even number that is equal to or lower than your Intuition Value. On a success with a cost, it takes half damage.
 
 **Befuddle.** A creature you can see within range is confused, and spends its next action doing nothing.
 
 **Blink.** As a Sleight, you translocate to an unoccupied square or hexagon within range.
 
-**Exhaust.** A creature you can see within range loses a number of Stamina Points equal to your Willpower Modifier.
+**Exhaust.** A creature you can see within range loses a number of Stamina Points equal to your Intuition Modifier.
 
 **Fire Bolt.** Make an attack against a creature you can see within range. On a hit, that creature takes 2d6 Fire damage and starts Burning.
 
-**Frostbite.** A layer of frost forms around a creature you can see within range. The target takes 1d8 Frost damage and the DT of every attack it makes is increased by 2 until the end of its next turn.
+**Frostbite.** A layer of frost forms around a creature you can see within range. The target takes 1d8 Frost damage and the DT of every attack it makes is increased by 3 until the end of its next turn.
 
 **Propel.** You propel a small object within range to hit a target. Make an attack against a creature or object you can see within range. On a hit, both the target and the propelled object take 3d4 Blunt damage.
 
