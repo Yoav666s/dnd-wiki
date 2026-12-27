@@ -337,7 +337,7 @@ The following is a list of Incantations. You can't cast the same Incantation two
 
 **Propel.** You propel a small object within range to hit a target. Make an attack against a creature or object you can see within range. On a hit, both the target and the propelled object take 3d4 Blunt damage.
 
-**Windstride.** As a Sleight, you cause the wind to boost you as you run. Your current speed is doubled until the end of your turn.
+**Windstride.** As a Sleight, you cause the wind to boost you as you run. Your current speed is tripled until the end of your turn.
 
 ## Invocations
 The following is a list of Invocations. After you cast an Invocation, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure. You can't cast the same Invocation two turns in a row.
@@ -359,7 +359,7 @@ The following is a list of Sorceries. After you cast a Sorcery, you must succeed
 
 **Heal.** A number of creatures equal to your Intuition Value that you can see within range regain missing Hit Points until they're back to full. You can also target yourself.
 
-**Greater Invisibility.** As a Sleight, you become Invisible until you attack or cast a spell. Until you finish a Rest, you can use a Sleight to regain this invisibility.
+**Greater Invisibility.** As a Sleight, you become Invisible until you attack or cast a spell. Until you finish a Rest or take a Break, you can use a Sleight to regain this invisibility.
 
 **Mind Control.** A creature you can see within range bends to your will and obeys your mental commands until it finishes a Rest. It repeats the Willpower check whenever it takes damage, ending the effect on a success.
 
