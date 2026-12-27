@@ -289,7 +289,7 @@ Casting spells is a rather obvious ordeal, but you can attempt to cast a spell c
 Unless stated otherwise, the casting time of a spell is 1 Action. Since casting a spell requires both verbal and somatic components, you can only cast one spell per turn. When you cast a spell on your turn, you can't speak, as you're already performing verbal components. You need at least one free hand to cast a spell.
 
 ## Intuition
-A certain level of intuition is required to cast some spells. If a spell's effect corresponds to your Intuition modifier, it must be +1 or higher for you to learn this spell. Similarly, if a spell's die is determined by your Intuition value, it must be 4 or higher for you to learn this spell.
+A certain level of intuition is required to cast some spells. If a spell's effect corresponds to your Intuition modifier, it must be +1 or higher for you to learn this spell unless stated otherwise. Similarly, if a spell's die is determined by your Intuition value, it must be 4 or higher for you to learn this spell.
 
 ## Known Spells
 If you have competence in Magic, you know a number of spells equal to your Knowledge Modifier. If you have competence in the Occultism skill, you know a number of spells equal to your Knowledge Value, instead. You can't learn a spell if its level requirement is higher than your Willpower Modifier. If your Willpower Modifier is 0, or if your Knowledge Value is 2, you can't learn any spells!
@@ -467,9 +467,9 @@ Shields are an uncommon sight in the Reckonfear universe, but they are highly ef
 # Character Progression
 In Reckonfear, Associates progress through Milestones Leveling. 
 
-**Atrribute Value Improvement.** When an Associate levels up, the player can choose between gaining 4 points to distribute to their attributes (according to Point Buy rules), or gain 2 points and Competence in a new skill. Unspent points can be saved up for later levels.
+**Attribute Value Improvement.** When an Associate levels up, the player can choose between gaining 4 points to distribute to their attributes (according to Point Buy rules), or gain 2 points and Competence in a new skill. Unspent points can be saved up for later levels.
 
-**Hit Points Increase.** The player rolls a die with a number of faces equal or lower to the Associate's Resilience value and adds the result to the maximum hit points of the Associate.
+**Hit Points Increase.** The player rolls a die with an even number of faces equal or lower to the Associate's Resilience value and adds the result to the maximum hit points of the Associate. If the Asscoaite's Resilience value is 3 or lower, it gains 1 hit point.
 
 **Spells.** If the Associate can cast spells and has competence in Occultism, the player can replace a number of known spells equal to the Associate's Knowledge modifier with different ones that are available to them.
 
