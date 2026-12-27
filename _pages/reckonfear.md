@@ -333,7 +333,7 @@ The following is a list of Incantations. You can't cast the same Incantation two
 
 **Fire Bolt.** Make an attack against a creature you can see within range. On a hit, that creature takes 3d6 Fire damage and starts Burning. On a success with a cost, it takes half damage only. On a critical failure, you take 1d4 Fire damage.
 
-**Frostbite.** A layer of frost forms around a creature you can see within range. The target takes 2d8 Frost damage and the DT of every attack it makes is increased by 4 until the end of its next turn. On a success with a cost, it takes half damage only.
+**Frostbite.** A layer of frost forms around a creature you can see within range. The target takes 2d8 Frost damage and the DT of every attack it makes is increased by 2 until the end of its next turn. On a success with a cost, it takes half damage only.
 
 **Leech.** A creature you can see within range takes Xd4 Withering damage and you regain half as many hit points (rounded down), where X is your Intuition modifier. On a success with a cost, it takes half damage only.
 
@@ -462,9 +462,13 @@ Shields are an uncommon sight in the Reckonfear universe, but they are highly ef
 **Actions with a Small Shield.** You can reload a weapon with the Reload Property while holding a Small Shield, and you can cast a spell while holding a Small Shield even if your other hand is occupied.
 
 # Character Progression
-In Reckonfear, Associates progress through Milestones Leveling. When an Associate levels up the player can choose between gaining 4 points to distribute to their attributes (according to Point Buy rules), or gain 2 points and Competence in a new skill. Unspent points can be saved up for later levels.
+In Reckonfear, Associates progress through Milestones Leveling. 
 
-If you can cast spells and have competence in Occultism, you can replace a number of your known spells equal to your Knowledge modifier with different ones that are available to you.
+**Atrribute Value Improvement.** When an Associate levels up, the player can choose between gaining 4 points to distribute to their attributes (according to Point Buy rules), or gain 2 points and Competence in a new skill. Unspent points can be saved up for later levels.
+
+**Hit Points Increase.** The player rolls a die with a number of faces equal or lower to the Associate's Resilience value and adds the result to the maximum hit points of the Associate.
+
+**Spells.** If the Associate can cast spells and has competence in Occultism, the player can replace a number of known spells equal to the Associate's Knowledge modifier with different ones that are available to them.
 
 # Death
 When you have 0 Hit Points and at least 1 Stamina Point, you are Dying, hanging onto life by a thread. At the start of each of your turns, you make a Vitality check. If you succeed, you are no longer Dying. After a failure, you lose 1 Stamina Point. A critical success brings you back to 1 Hit Point. A critical failure causes you to lose 2 Stamina Points. A success with a cost counts will stabilize you, but you still lose 1 Stamina Point. Whenever you take damage while you're at 0 hit points, you lose 1 Stamina Point. If you run out of Stamina Points while you're at 0 Hit Points, you die.
