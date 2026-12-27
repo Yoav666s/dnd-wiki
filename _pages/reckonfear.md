@@ -261,14 +261,14 @@ On your turn in combat, you can move a number of a squares (or hexagons) equal t
 Each round of combat takes 10 in-game seconds. After every 6 rounds (or 1 in-game minute), on the start of each creature's turn, that creature must succeed an Endurance check with Inverse Difficulty based on its Resilience or lose a Stamina Point.
 
 # Magic
-In the Reckonfear universe Magic is broadly illegal, but there are those who practice it n secret. There are 4 levels of spells. In order to cast them, you need competence in Magic and a high enough Willpower Modifier.
+In the Reckonfear universe Magic is broadly illegal, but there are those who practice it in secret. There are 4 levels of spells. In order to cast them, you need competence in Magic and a high enough Willpower Modifier and level.
 
-| Spell Level | Required Willpower Modifier | Description |
-| :---: | :---: | :---- |
-| Jinx | +1 | A cheap spell that can be cast without limit, but generally has a very subtle effect. |
-| Incantation | +2 | A simple spell that can be cast reliably. |
-| Invocation | +3 | A powerful spell that costs a Stamina point. |
-| Sorcery | +4 | An advanced spell that can only be cast once between Rests. |
+| Spell Level | Required Willpower Modifier | Required Level | Description |
+| :---: | :---: | :---: | :---- |
+| Jinx | +1 | 1 | A cheap spell that can be cast without limit, but generally has a very subtle effect. |
+| Incantation | +2 | 2 | A simple spell that can be cast reliably. |
+| Invocation | +3 | 3 | A powerful spell that costs a Stamina point. |
+| Sorcery | +4 | 4 | An advanced spell that can only be cast once between Rests. |
 
 ## Adversarial Effects
 When you cast a spell with a negative effect on an unwilling (or unknowing) creature, you must succeed a Magic check contested by that creature's Fortitude.
@@ -459,6 +459,8 @@ Shields are an uncommon sight in the Reckonfear universe, but they are highly ef
 
 # Character Progression
 In Reckonfear, Associates progress through Milestones Leveling. When an Associate levels up the player can choose between gaining 4 points to distribute to their attributes (according to Point Buy rules), or gain 2 points and Competence in a new skill. Unspent points can be saved up for later levels.
+
+If you can cast spells and have competence in Occultism, you can replace a number of your known spells equal to your Knowledge modifier with different ones that are available to you.
 
 # Death
 When you have 0 Hit Points and at least 1 Stamina Point, you are Dying, hanging onto life by a thread. At the start of each of your turns, you make a Vitality check. If you succeed, you are no longer Dying. After a failure, you lose 1 Stamina Point. A critical success brings you back to 1 Hit Point. A critical failure causes you to lose 2 Stamina Points. A success with a cost counts will stabilize you, but you still lose 1 Stamina Point. Whenever you take damage while you're at 0 hit points, you lose 1 Stamina Point. If you run out of Stamina Points while you're at 0 Hit Points, you die.
