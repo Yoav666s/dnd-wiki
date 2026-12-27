@@ -285,17 +285,20 @@ Casting spells is a rather obvious ordeal, but you can attempt to cast a spell c
 | Invocation | 6 |
 | Sorcery | 8 |
 
-## Spell Range
-The range of your spells equals to twice your Intuition modifier plus 4.
-
 ## Casting Spells
 Unless stated otherwise, the casting time of a spell is 1 Action. Since casting a spell requires both verbal and somatic components, you can only cast one spell per turn. When you cast a spell on your turn, you can't speak, as you're already performing verbal components. You need at least one free hand to cast a spell.
+
+## Intuition
+A certain level of intuition is required to cast some spells. If a spell's effect corresponds to your Intuition modifier, it must be +1 or higher for you to learn this spell. Similarly, if a spell's die is determined by your Intuition value, it must be 4 or higher for you to learn this spell.
 
 ## Known Spells
 If you have competence in Magic, you know a number of spells equal to your Knowledge Modifier. If you have competence in the Occultism skill, you know a number of spells equal to your Knowledge Value, instead. You can't learn a spell if its level requirement is higher than your Willpower Modifier. If your Willpower Modifier is 0, or if your Knowledge Value is 2, you can't learn any spells!
 
 ## Spell Duration
 Unless stated otherwise, a continuous spell's duration ends when you take a Break or a rest.
+
+## Spell Range
+The range of your spells equals to twice your Intuition modifier plus 4.
 
 ## Jinxes
 The following is a list of Jinxes.
@@ -312,7 +315,7 @@ The following is a list of Jinxes.
 
 **Mend.** A creature you touch (possibly yourself) regains 2d4 hit points unless it is dying. It cannot benefit from this spell again before it benefits from a Break or Rest.
 
-**Minor Telekinesis.** As a Sleight, you manipulate a small object (such as a paperweight) or mechanism (such as an unlocked door handle). You can utilize it, topple it over, or move it to a place within range (possibly to your or another creature's hand). The object moves too slowly to deal damage unless you drop it a distance of 1 or more squares or hexagons as an Action; make an attack against the creature or object. On a hit, both the manipulated object and the target take 1d4 Blunt damage per square or hexagon. You can keep the object at a height equal to your Intuition modifier. Alternatively, as an Action, if you're competent in the Precision skill, you can operate a small Precision weapon (such as a pistol or a dagger) to make 1 attack. The Competence die you roll is based on your Willpower Value.
+**Minor Telekinesis.** As a Sleight, you manipulate a small object (such as a paperweight) or mechanism (such as an unlocked door handle). You can utilize it, topple it over, or move it to a place within range (possibly to your or another creature's hand). The object moves too slowly to deal damage unless you drop it a distance of 1 or more squares or hexagons as an Action; make an attack against the creature or object. On a hit, both the manipulated object and the target take 1d4 Blunt damage per square or hexagon. You can keep the object at a height equal to your Intuition modifier above the ground (if it is +0, you can only topple over objects or drag them across the ground). Alternatively, as an Action, if you're competent in the Precision skill, you can operate a small Precision weapon (such as a pistol or a dagger) to make 1 attack. The Competence die you roll is based on your Willpower Value.
 
 **Puff of Smoke.** You create a puff of smoke that fills a sphere centered on you with a radius equal to your Spell Range. The smoke disperses at the start of your next turn. Every creature (including you) that enters the area or starts its turn there must succeed an Awareness check or become Blinded until the smoke is gone or it exists the area.
 
@@ -333,7 +336,7 @@ The following is a list of Incantations. You can't cast the same Incantation two
 
 **Fire Bolt.** Make an attack against a creature you can see within range. On a hit, that creature takes 3d6 Fire damage and starts Burning. On a success with a cost, it takes half damage only. On a critical failure, you take 1d4 Fire damage.
 
-**Frostbite.** A layer of frost forms around a creature you can see within range. The target takes 2d8 Frost damage and the DT of every attack it makes is increased by 2 until the end of its next turn. On a success with a cost, it takes half damage only.
+**Frostbite.** A layer of frost forms around a creature you can see within range. The target takes 2d8 Frost damage and the DT of every attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a success with a cost, it takes half damage only.
 
 **Leech.** A creature you can see within range takes Xd4 Withering damage and you regain half as many hit points (rounded down), where X is your Intuition modifier. On a success with a cost, it takes half damage only.
 
@@ -365,7 +368,7 @@ The following is a list of Sorceries. After you cast a Sorcery, you must succeed
 
 **Greater Invisibility.** As a Sleight, you become Invisible until you attack or cast a spell. Until you finish a Rest or take a Break, you can use a Sleight to regain this invisibility.
 
-**Mind Control.** A creature you can see within range bends to your will and obeys your mental commands until it finishes a Rest. It repeats the Willpower check whenever it takes damage, ending the effect on a success.
+**Mind Control.** A creature you can see within range bends to your will and obeys your mental commands until it finishes a Rest. You repeat the contested Magic check whenever it takes damage, ending the effect on a failure or success with a cost.
 
 **Translocation.** You and a number of willing creatures equal to up to your Intuition Value that you can see within range translocate to a place you've been to before.
 
