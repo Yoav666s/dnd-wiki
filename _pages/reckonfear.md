@@ -202,7 +202,7 @@ There is a number of things you can do that don't count as a full action, detail
 
 **Offhand Attack.** If you took the Attack action and made at least one attack with a Light weapon, you can make one offhand attack with a different Light weapon you're holding as a Sleight. Alternatively, if you took the Attack action and made at least one Unarmed attack, you can make an extra Unarmed attack with your other hand.
 
-**Sprint.** Make a Mobility check with Inverse Difficulty based on your Resilience modifier. On a Success, double your speed. On Failure, increase your speed by your Agility modifier. On a Critical Success, triple your speed. On a Critical Failure, increase your speed by half your Agility modiifer.
+**Sprint.** Make a Mobility check with Inverse Difficulty based on your Resilience modifier. On a Success, double your speed. On Failure, increase your speed by your Agility modifier. On a Critical Success, triple your speed. On a Critical Failure, increase your speed by half your Agility modifer.
 
 ## Special Actions
 There are special actions that don't require an Action or a Sleight. You can take one Special Action per turn.
@@ -237,7 +237,7 @@ When you take the attack action on your turn, you can attack a number of times e
 
 **Success with a Cost.** When you hit with a physical attack and succeed with a cost, you deal only half damage.
 
-**Critical Miss.** When you Critically miss with a physical attack, your DR is lowered by 1 for the next attack the target makes against you. This effect accumulates if you Critically miss more than once on your turn.
+**Critical Miss.** When you critically miss with a physical attack, your DR is lowered by 1 for the next attack the target makes against you. This effect accumulates if you critically miss more than once on your turn.
 
 ### Unarmed Attacks
 Unarmed attacks use the Brawn skill and deal damage equal to your Strength Modifier plus your Unarmed Die.
@@ -358,17 +358,17 @@ The following is a list of Invocations. After you cast an Invocation, you must s
 
 **Conjuration.** You create a large or smaller inanimate object in an unoccupied space you can see within range. It looks completely ordinary, has no monetary value, and disappears after you finish a Rest or cast this spell again. Alternatively, you can conjure a weapon in your hands as a Sleight.
 
-**Exhaust.** A creature you can see within range loses a number of Stamina Points equal to your Intuition Modifier and you take Xd4 Withering damage, where X is your Intuition modifier (you only take this damage on a Success, Success with a Cost or a Critical Failure). On a Critical Success, the creature loses a number of Stamina Points equal to *twice* your Intuition modifier. On a Success with a Cost, it loses a number of Stamina Points equal to *half* your Intuition modifier (rounded down).
+**Exhaust.** A creature you can see within range loses a number of Stamina Points equal to your Intuition Modifier and you take Xd4 Withering damage, where X is your Intuition modifier (you only take this damage on a Success, Success with a Cost or a Critical Failure). On a Critical Success, you don't take damage. On a Success with a Cost, it loses a number of Stamina Points equal to *half* your Intuition modifier (rounded down).
 
 **Fireball.** Make an attack against a creature you can see within range. On a hit, it takes Fire damage equal to 7d6 and starts Burning. On a Success with a Cost, it takes half damage only.
+
+**Frighten.** A creature you can see within range must succeed a Composure check contested by your Magic or be Terrified for 1 minute. On a Success with a Cost, it is Terrified for 30 seconds. On a Critical Failure, it is Terrified until it benefits from a Break or Rest.
 
 **Invisibility.** You become Invisible until you attack or cast a spell.
 
 **Restore.** A creature you can see within range (or yourself) regains XdY missing Hit Points where X is your Intuition Modifier and Y is the largest even number that is equal to or lower than your Intuition Value.
 
-**Telekinesis.** You manipulate a large or smaller creature or object you can see within range. When you cast this spell and as an action on your subsequent turns, you can pose it, utilize it, topple it over, or move it to a place within range. The object or creature moves too slowly to deal damage unless you drop it a distance of 1 or more spaces; make an attack against the creature or object. On a hit, both the manipulated creature or object and the target take 1dZ Blunt damage per space, where Z is 4 for a small creature or object, 8 for a medium creature or object, and 12 for a large creature or object. You can keep the object at a height equal to your Intuition modifier above the ground (if it is +0, you can only topple over objects or drag them across the ground) Unless you drop the creature or object, you maintain control over an unwilling creature for 1 minute, but repeat the contested Magic check at the start of each of your subsequent turns. On a Success with a Cost (on any contested Magic check you make as a result of this spell), the maximum time you can maintain control over an unwilling creature shortens by 10 seconds.
-
-**Frighten.** A creature you can see within range is Terrified for 1 minute. On a Success with a Cost, it is Terrified for 30 seconds.
+**Telekinesis.** You manipulate a large or smaller creature or object you can see within range. When you cast this spell and as an action on your subsequent turns, you can pose it, utilize it, topple it over, or move it to a place within range. The object or creature moves too slowly to deal damage unless you drop it a distance of 1 or more spaces; make an attack against the creature or object. On a hit, both the manipulated creature or object and the target take 1dZ Blunt damage per space, where Z is 4 for a small creature or object, 8 for a medium creature or object, and 12 for a large creature or object. You can keep the creature or object at a height equal to your Intuition modifier above the ground (if it is +0, you can only topple over objects or drag them across the ground). Unless you drop the creature or object, you maintain control over it for 1 minute, but repeat the contested Magic check at the start of each of your subsequent turns against an unwilling creature. On a Success with a Cost (on any contested Magic check you make as a result of this spell), the maximum time you can maintain control over an unwilling creature shortens by 10 seconds.
 
 **Transform.** You transform into another creature the same size as you and with the same arrangement of limbs that you have. You decide what you look and sound like, though none of your game statistics change. Your clothing and equipment are not affected. Until your next Break or Rest, you can transform again as an Action. The spell ends if you transform back to your true form (no action required).
 
@@ -485,7 +485,7 @@ In Reckonfear, Associates progress through Milestones Leveling.
 **Spells.** If the Associate can cast spells and has competence in Occultism, the player can replace a number of known spells equal to the Associate's Knowledge modifier with different ones that are available to them.
 
 # Death
-When you have 0 Hit Points and at least 1 Stamina Point, you are Dying, hanging onto life by a thread. At the start of each of your turns, you make a Vitality check. If you succeed, you are no longer Dying. After a Failure, you lose 1 Stamina Point. A Critical Success brings you back to 1 Hit Point. A Critical Failure causes you to lose 2 Stamina Points. A Success with a Cost counts will stabilize you, but you still lose 1 Stamina Point. Whenever you take damage while you're at 0 hit points, you lose 1 Stamina Point. If you run out of Stamina Points while you're at 0 Hit Points, you die.
+When you have 0 Hit Points and at least 1 Stamina Point, you are Dying, hanging onto life by a thread. At the start of each of your turns, you make a Vitality check. If you succeed, you are no longer Dying. After a Failure, you lose 1 Stamina Point. A Critical Success brings you back to 1 Hit Point. A Critical Failure causes you to lose 2 Stamina Points. A Success with a Cost will stabilize you, but you still lose 1 Stamina Point. Whenever you take damage while you're at 0 hit points, you lose 1 Stamina Point. If you run out of Stamina Points while you're at 0 Hit Points, you die.
 
 # Example Builds
 The following are examples for legal, optimized builds.
