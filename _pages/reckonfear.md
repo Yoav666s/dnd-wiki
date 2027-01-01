@@ -26,7 +26,7 @@ Sometimes, the Reckoner will ask you to roll with difficulty. That means you rol
 
 **Difficulty Tier.** The DT determines the size of the Difficulty Die. It's always an even number between 2~12. If the DT is 2, you don't roll a Difficulty Die.
 
-**Contested Checks.** Some actions will require making a check against another character's Skill. If the contesting character is competent, the DT of the contested check equals the largest even number that is equal or lower to that character's corresponding Attribute Value. Otherwise, it equals the largest even number that is equal or lower to *half* the corresponding Attribute Value (rounded down). For example, an Associate's Deceit check will be contested with another character's Judgement. The check favors the *active* party, so if an Associate suspects another character is lying, the player will roll a Judgement check contested by the other character's Deceit.
+**Contested Checks.** Some actions will require making a check against another character's Skill. If the contesting character is competent, the DT of the contested check equals the largest even number that is equal or lower to that character's corresponding Attribute Value. Otherwise, it equals the largest even number that is equal or lower to *half* the corresponding Attribute Value (rounded down, minimum 2). For example, an Associate's Deceit check will be contested with another character's Judgement. The check favors the *active* party, so if an Associate suspects another character is lying, the player will roll a Judgement check contested by the other character's Deceit.
 
 **Inverse Difficulty.** Some things will require making a check with Inverse Difficulty based on one of your ability Attributes. The DT is `14 – the Ability Attribute`. If the DT is odd, subtract 1 from it.
 
@@ -307,9 +307,9 @@ The following is a list of Jinxes.
 
 **Chill.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d8 Frost damage and the DT of the next attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a success with a cost, it takes half damage only. Alternatively, you cause a layer of frost to engulf a small object you can see within range as a sleight. If you chill a melee weapon in this way, it deals an additional 1d8 Frost damage on the next attack made with it until the end of your next turn.
 
-**Crackle.** Make an attack against a creature you can see within range. On a hit, a creature takes 1dY Lightning damage, where Y is the largest even number that is equal to or lower than your Intuition Value. On a success with a cost, it takes half damage. On a critical failure, you take 1d4 Lightning damage. Alternatively, you power or fry a machine that relies on electricity with a successful Magic check (DT determined by the Reckoner).
+**Crackle.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d12 Lightning damage. On a success with a cost, it takes half damage. On a critical failure, you take 1d4 Lightning damage. Alternatively, you power or fry a machine that relies on electricity with a successful Magic check (DT determined by the Reckoner).
 
-**Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or more hands. While you hold a flame, Unarmed attacks you make with it deal an additional 1d4 Fire damage and cause the target to start Burning on a hit, or you can hurl one or more flames at a creature within range as an action (extinguishing it from your hand). Make an attack against a creature of your choice for each flame you're hurling. On a hit, a creature takes 1d6 Fire damage and starts burning. On a success with a cost, it takes half damage only. On a critical failure, you take 1d4 Fire damage.
+**Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or more of your free hands. While you hold a flame, you can hurl one or more flames at a creature within range as an action, extinguishing it from your hand. Make an attack against a creature of your choice for each flame you're hurling. On a hit, a creature takes 1d6 Fire damage and starts burning. On a success with a cost, it takes half damage only. On a critical failure, you take 1d4 Fire damage.
 
 **Flicker.** You become Invisible as an idle, illusory image of you appears in your space. You remain Invisible until the start of your next turn or until someone touches your illusion. When you become visible again, the illusion disappears and it will seem as if you had translocated to your current position.
 
@@ -317,7 +317,7 @@ The following is a list of Jinxes.
 
 **Lesser Conjuration.** As a Sleight, you create a small inanimate object in your hand, such as a pen, a dagger, or a loaded derringer. It looks and functions like a completely ordinary object, except for the fact that it's visibly magical. It has no monetary value and disappears after 1 minute or if you let go of it (no action required).
 
-**Mend.** A creature you touch (possibly yourself) regains Xd4 hit points unless it is dying, where X is your Intuition modifier. It cannot benefit from this spell again before it benefits from a Break or Rest.
+**Mend.** A creature you touch (possibly yourself) regains Xd4 hit points, where X is your Intuition modifier. It cannot benefit from this spell again before it benefits from a Break or Rest.
 
 **Minor Telekinesis.** As a Sleight, you manipulate a small object (such as a paperweight) or mechanism (such as an unlocked door handle). You can utilize it, topple it over, or move it to a place within range (possibly to your or another creature's hand). The object moves too slowly to deal damage unless you drop it a distance of 1 or more squares or hexagons as an Action; make an attack against the creature or object. On a hit, both the manipulated object and the target take 1d4 Blunt damage per square or hexagon. You can keep the object at a height equal to your Intuition modifier above the ground (if it is +0, you can only topple over objects or drag them across the ground). Alternatively, as an Action, if you're competent in the Precision skill, you can operate a small Precision weapon (such as a pistol or a dagger) to make 1 attack. The Competence die you roll is based on your Willpower Value.
 
@@ -326,6 +326,8 @@ The following is a list of Jinxes.
 **Snatch/Stow.** As a Sleight, you translocate a small object you can see within range that isn't being worn or carried by another creature to one of your free hands. Alternatively, as a sleight, you translocate a small object you're holding to a pocket, satchel, or somewhere else on your person.
 
 **Stumble.** As a Sleight, you cause a creature you can see within range to stumble as it walks or runs, halving its movement Speed until the end of its next turn (rounded down).
+
+**Twin Arcane Bolts.** Make two attacks against one or more creatures you can see within range. On a hit, a creature takes 1dY Puncture damage where Y is the largest even number that is equal to or lower than your Intuition Value. On a success with a cost, it takes half damage.
 
 **Whisper.** As a Sleight, you whisper a short message that a creature you can see within range hears in its mind. You must be able to whisper the message in 10 seconds or less.
 
@@ -355,7 +357,7 @@ The following is a list of Invocations. After you cast an Invocation, you must s
 
 **Exhaust.** A creature you can see within range loses a number of Stamina Points equal to your Intuition Modifier.
 
-**Fireball.** Make an attack against a creature you can see within range. On a hit, it takes Fire damage equal to 6d6 and starts Burning. On a success with a cost, it takes half damage only.
+**Fireball.** Make an attack against a creature you can see within range. On a hit, it takes Fire damage equal to 7d6 and starts Burning. On a success with a cost, it takes half damage only.
 
 **Invisibility.** You become Invisible until you attack or cast a spell.
 
@@ -368,7 +370,7 @@ The following is a list of Invocations. After you cast an Invocation, you must s
 ## Sorceries
 The following is a list of Sorceries. After you cast a Sorcery, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure. Once you cast a Sorcery, you can't cast a Sorcery again until you benefit from a Break or Rest.
 
-**Heal.** A creature you can see within range regain missing Hit Points until it's back to full. You can also target yourself.
+**Heal.** A creature you can see within range regains missing Hit Points until it's back to full. You can also target yourself.
 
 **Greater Invisibility.** As a Sleight, you become Invisible until you attack or cast a spell. For 1 minute, you can use a Sleight to regain this invisibility.
 
