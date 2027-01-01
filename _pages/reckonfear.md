@@ -313,7 +313,9 @@ The following is a list of Jinxes.
 
 **Lesser Conjuration.** As a Sleight, you create a small inanimate object in your hand, such as a pen, a dagger, or a loaded derringer. It looks and functions like a completely ordinary object, except for the fact that it's visibly magical. It has no monetary value and disappears after 1 minute or if you let go of it (no action required).
 
-**Mend.** A creature you touch (possibly yourself) regains 2d4 hit points unless it is dying. It cannot benefit from this spell again before it benefits from a Break or Rest.
+**Lightning Crack.** Make X attacks against one or more creatures within range, where X is your Grit modifier. On a hit, a creature takes 1dY Lightning damage, where Y is the largest even number that is equal to or lower than your Intuition Value. On a success with a cost, it takes half damage. On a critical failure, you take 1d4 Lightning damage.
+
+**Mend.** A creature you touch (possibly yourself) regains Xd4 hit points unless it is dying, where X is your Intuition modifier. It cannot benefit from this spell again before it benefits from a Break or Rest.
 
 **Minor Telekinesis.** As a Sleight, you manipulate a small object (such as a paperweight) or mechanism (such as an unlocked door handle). You can utilize it, topple it over, or move it to a place within range (possibly to your or another creature's hand). The object moves too slowly to deal damage unless you drop it a distance of 1 or more squares or hexagons as an Action; make an attack against the creature or object. On a hit, both the manipulated object and the target take 1d4 Blunt damage per square or hexagon. You can keep the object at a height equal to your Intuition modifier above the ground (if it is +0, you can only topple over objects or drag them across the ground). Alternatively, as an Action, if you're competent in the Precision skill, you can operate a small Precision weapon (such as a pistol or a dagger) to make 1 attack. The Competence die you roll is based on your Willpower Value.
 
