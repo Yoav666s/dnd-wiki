@@ -454,8 +454,8 @@ Most people in the Reckonfear universe don't wear armor in their daily life. How
 | Category | DR Bonus | Requirements | Penalties | Examples |
 | :---: | :---: | :---: | :---: | :---: |
 | Light Armor | 2 | 8 Agility | - | Leather |
-| Medium Armor | 3 | 8 Resilience | +2 DT for Endurance, Magic, and Stealth checks | Mail, scale |
-| Heavy Armor | 4 | 8 Strength, 8 Resilience | +4 DT for Endurance, Magic, and Stealth checks | Plate |
+| Medium Armor | 3 | 8 Resilience | +2 DT for Channeling, Endurance, Magic, and Stealth checks | Mail, scale |
+| Heavy Armor | 4 | 8 Strength, 8 Resilience | +4 DT for Channeling, Endurance, Magic, and Stealth checks | Plate |
 
 **Maximum Increase.** A piece of armor cannot increase your DR or DTs to be higher than 12.
 
@@ -481,7 +481,7 @@ In Reckonfear, Associates progress through Milestones Leveling.
 
 **Hit Points Increase.** The player rolls a die with an even number of faces equal or lower to the Associate's Resilience value and adds the result to the maximum hit points of the Associate. If the Associate's Resilience value is 3 or lower, it gains 1 hit point.
 
-**Spells.** If the Associate can cast spells and has competence in Occultism, the player can replace a number of known spells equal to the Associate's Knowledge modifier with different ones that are available to them.
+**Spells.** If the Associate can cast spells and has competence in Occultism, the player can replace a number of known spells equal to the Associate's Knowledge modifier with different ones that are available to them. If the Associate doesn't have competence in Occultism, the player can replace 1 known spell, instead.
 
 # Death
 When you have 0 Hit Points and at least 1 Stamina Point, you are Dying, hanging onto life by a thread. At the start of each of your turns, you make a Vitality check. If you succeed, you are no longer Dying. After a Failure, you lose 1 Stamina Point. A Critical Success brings you back to 1 Hit Point. A Critical Failure causes you to lose 2 Stamina Points. A Success with a Cost will stabilize you, but you still lose 1 Stamina Point. Whenever you take damage while you're at 0 hit points, you lose 1 Stamina Point. If you run out of Stamina Points while you're at 0 Hit Points, you die.
