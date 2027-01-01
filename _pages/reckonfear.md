@@ -327,8 +327,6 @@ The following is a list of Jinxes.
 
 **Stumble.** As a Sleight, you cause a creature you can see within range to stumble as it walks or runs, halving its movement Speed until the end of its next turn (rounded down).
 
-**Twin Arcane Bolts.** Make two attacks against one or more creatures you can see within range. On a hit, a creature takes 1dY Puncture damage where Y is the largest even number that is equal to or lower than your Intuition Value. On a success with a cost, it takes half damage.
-
 **Whisper.** As a Sleight, you whisper a short message that a creature you can see within range hears in its mind. You must be able to whisper the message in 10 seconds or less.
 
 ## Incantations
@@ -338,7 +336,7 @@ The following is a list of Incantations. You can't cast the same Incantation two
 
 **Befuddle.** A creature you can see within range is confused, and spends its next action doing nothing.
 
-**Blink.** As a Sleight, you translocate to an unoccupied square or hexagon within range.
+**Blink.** As a Sleight, you translocate to an unoccupied space you can see within range. The DT of the next attack you make is reduced by 2 (to a minimum of 2) unless you use your movement.
 
 **Fire Bolt.** Make an attack against a creature you can see within range. On a hit, that creature takes 3d6 Fire damage and starts Burning. On a success with a cost, it takes half damage only. On a critical failure, you take 1d4 Fire damage.
 
