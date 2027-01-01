@@ -291,7 +291,7 @@ Unless stated otherwise, the casting time of a spell is 1 Action. Since casting 
 A certain level of intuition is required to cast some spells. If a spell's effect corresponds to your Intuition modifier, it must be +1 or higher for you to learn this spell unless stated otherwise. Similarly, if a spell's die is determined by your Intuition value, it must be 4 or higher for you to learn this spell.
 
 ## Known Spells
-If you have competence in Magic, you know a number of spells equal to your Knowledge Modifier. If you have competence in the Occultism skill, you know a number of spells equal to your Knowledge Value, instead. You can't learn a spell if its level requirement is higher than your Willpower Modifier. If your Willpower Modifier is 0, or if your Knowledge Value is 2, you can't learn any spells!
+If you have competence in Magic, you know a number of spells equal to your Knowledge Modifier. If you have competence in the Occultism skill, you know a number of spells equal to your Knowledge Value, instead. You can't learn a spell if its level requirement is higher than your Willpower Modifier or your Associate's level. If your Willpower Modifier is 0, or if your Knowledge Value is 2, you can't learn any spells!
 
 ## Spell Duration
 Unless stated otherwise, a continuous spell's duration ends when you take a Break or a rest.
@@ -316,8 +316,6 @@ The following is a list of Jinxes.
 **Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or more of your free hands. While you hold a flame, you can hurl one or more flames at a creature within range as an action, extinguishing it from your hand. Make an attack against a creature of your choice for each flame you're hurling. On a hit, a creature takes 1d6 Fire damage and starts burning. On a Success with a Cost, it takes half damage only. On a Critical Failure, you take 1d4 Fire damage.
 
 **Flicker.** You become Invisible as an idle, illusory image of you appears in your space. You remain Invisible until the start of your next turn or until someone touches your illusion. When you become visible again, the illusion disappears and it will seem as if you had translocated to your current position.
-
-**Fumble.** As a Sleight, you increase the DT of the next check a creature you can see within range makes in the next minute by twice your Intuition Modifier to a maximum of 12.
 
 **Lesser Conjuration.** As a Sleight, you create a small inanimate object in your hand, such as a pen, a dagger, or a loaded derringer. It looks and functions like a completely ordinary object, except for the fact that it's visibly magical. It has no monetary value and disappears after 1 minute or if you let go of it (no action required).
 
@@ -346,6 +344,8 @@ The following is a list of Incantations. You can't cast an Incantation if you ca
 
 **Frostbite.** A layer of frost forms around a creature you can see within range. The target takes 2d8 Frost damage and the DT of every attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a Success with a Cost, it takes half damage only.
 
+**Fumble.** As a Sleight, you increase the DT of the next check a creature you can see within range makes in the next minute by twice your Intuition Modifier to a maximum of 12.
+
 **Leech.** A creature you can see within range takes Xd6 Withering damage and you regain half as many hit points (rounded down), where X is your Intuition modifier. On a Success with a Cost, it takes half damage only.
 
 **Propel.** You propel a small object within range to hit a target. Make an attack against a creature or object you can see within range. On a hit, both the target and the propelled object take 2d12 Blunt damage. On a Success with a Cost, they take half damage.
@@ -365,7 +365,7 @@ The following is a list of Invocations. You can't cast an Invocation if you cast
 
 **Invisibility.** You become Invisible until you attack or cast a spell.
 
-**Restore.** A creature you can see within range (or yourself) regains XdY missing Hit Points where X is your Intuition Modifier and Y is the largest even number that is equal to or lower than your Intuition Value.
+**Restore.** A creature you can see within range (or yourself) regains XdY missing Hit Points where X is your Intuition Modifier and Y is the largest even number that is equal to or lower than your Intuition Value. It cannot benefit from this spell again before it benefits from a Break or Rest.
 
 **Telekinesis.** You manipulate a large or smaller creature or object you can see within range. When you cast this spell and as an action on your subsequent turns, you can pose it, utilize it, topple it over, or move it to a place within range. The object or creature moves too slowly to deal damage unless you drop it a distance of 1 or more spaces; make an attack against the creature or object. On a hit, both the manipulated creature or object and the target take 1dZ Blunt damage per space, where Z is 4 for a small creature or object, 8 for a medium creature or object, and 12 for a large creature or object. You can keep the creature or object at a height equal to your Intuition modifier above the ground (if it is +0, you can only topple over objects or drag them across the ground). Unless you drop the creature or object, you maintain control over it for 1 minute, but repeat the contested Magic check at the start of each of your subsequent turns against an unwilling creature. On a Success with a Cost (on any contested Magic check you make as a result of this spell), the maximum time you can maintain control over an unwilling creature shortens by 10 seconds.
 
@@ -454,8 +454,8 @@ Most people in the Reckonfear universe don't wear armor in their daily life. How
 | Category | DR Bonus | Requirements | Penalties | Examples |
 | :---: | :---: | :---: | :---: | :---: |
 | Light Armor | 2 | 8 Agility | - | Leather |
-| Medium Armor | 3 | 8 Resilience | +2 DT for Endurance and Stealth checks | Mail, scale |
-| Heavy Armor | 4 | 8 Strength, 8 Resilience | +4 DT for Endurance and Stealth checks | Plate |
+| Medium Armor | 3 | 8 Resilience | +2 DT for Endurance, Magic, and Stealth checks | Mail, scale |
+| Heavy Armor | 4 | 8 Strength, 8 Resilience | +4 DT for Endurance, Magic, and Stealth checks | Plate |
 
 **Maximum Increase.** A piece of armor cannot increase your DR or DTs to be higher than 12.
 
