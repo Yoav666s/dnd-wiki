@@ -313,7 +313,7 @@ The following is a list of Jinxes.
 
 **Lesser Conjuration.** As a Sleight, you create a small inanimate object in your hand, such as a pen, a dagger, or a loaded derringer. It looks and functions like a completely ordinary object, except for the fact that it's visibly magical. It has no monetary value and disappears after 1 minute or if you let go of it (no action required).
 
-**Lightning Crack.** Make X attacks against one or more creatures within range, where X is your Grit modifier. On a hit, a creature takes 1dY Lightning damage, where Y is the largest even number that is equal to or lower than your Intuition Value. On a success with a cost, it takes half damage. On a critical failure, you take 1d4 Lightning damage. Alternatively, you power or fry a machine that relies on electricity with a successful Magic check (DT determined by the Reckoner).
+**Lightning Crack.** Make an attack against a creatures within range. On a hit, a creature takes 1dY Lightning damage, where Y is the largest even number that is equal to or lower than your Intuition Value. On a success with a cost, it takes half damage. On a critical failure, you take 1d4 Lightning damage. Alternatively, you power or fry a machine that relies on electricity with a successful Magic check (DT determined by the Reckoner).
 
 **Mend.** A creature you touch (possibly yourself) regains Xd4 hit points unless it is dying, where X is your Intuition modifier. It cannot benefit from this spell again before it benefits from a Break or Rest.
 
