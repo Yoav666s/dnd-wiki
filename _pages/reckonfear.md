@@ -267,8 +267,8 @@ In the Reckonfear universe Magic is broadly illegal, but there are those who pra
 | :---: | :---: | :---: | :---- |
 | Jinx | +1 | 1 | A cheap spell that can be cast without limit, but generally has a very subtle effect. |
 | Incantation | +2 | 2 | A simple spell that can be cast reliably. |
-| Invocation | +3 | 3 | A powerful spell that costs a Stamina point. |
-| Sorcery | +4 | 4 | An advanced spell that can only be cast once between Rests. |
+| Invocation | +3 | 3 | A powerful spell that might drain a Stamina point. |
+| Sorcery | +4 | 4 | An advanced spell that can only be cast once between Breaks or Rests, potentially draining a Stamina point. |
 
 ## Adversarial Effects
 When you cast a spell with a negative effect on an unwilling (or unknowing) creature, you must succeed a Magic check contested by that creature's Fortitude.
@@ -305,15 +305,17 @@ The following is a list of Jinxes.
 
 **Barrier.** As a Sleight, you create a barrier of arcane energy to protect a creature you can see within range (or yourself). The creature's DR is increased by your Intuition Modifier (to a maximum of 12) until the end of its next turn.
 
-**Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or both hands. While you hold a flame, Unarmed attacks you make with it deal an additional 1d4 Fire damage and cause the target to start Burning on a hit.
+**Chill.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d8 Frost damage and the DT of the next attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a success with a cost, it takes half damage only. Alternatively, you cause a layer of frost to engulf a small object you can see within range as a sleight. If you chill a melee weapon in this way, it deals an additional 1d8 Frost damage on the next attack made with it until the end of your next turn.
+
+**Crackle.** Make an attack against a creature you can see within range. On a hit, a creature takes 1dY Lightning damage, where Y is the largest even number that is equal to or lower than your Intuition Value. On a success with a cost, it takes half damage. On a critical failure, you take 1d4 Lightning damage. Alternatively, you power or fry a machine that relies on electricity with a successful Magic check (DT determined by the Reckoner).
+
+**Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or more hands. While you hold a flame, Unarmed attacks you make with it deal an additional 1d4 Fire damage and cause the target to start Burning on a hit, or you can hurl one or more flames at a creature within range as an action. Make an attack against a creatures of your choice for each flame you're hurling. On a hit, a creature takes 1d6 Fire damage and starts burning. On a success with a cost, it takes half damage only. On a critical failure, you take 1d4 Fire damage.
 
 **Flicker.** You become Invisible as an idle, illusory image of you appears in your space. You remain Invisible until the start of your next turn or until someone touches your illusion. When you become visible again, the illusion disappears and it will seem as if you had translocated to your current position.
 
 **Fumble.** As a Sleight, you increase the DT of the next check a creature you can see within range makes in the next minute by twice your Intuition Modifier to a maximum of 12.
 
 **Lesser Conjuration.** As a Sleight, you create a small inanimate object in your hand, such as a pen, a dagger, or a loaded derringer. It looks and functions like a completely ordinary object, except for the fact that it's visibly magical. It has no monetary value and disappears after 1 minute or if you let go of it (no action required).
-
-**Lightning Crack.** Make an attack against a creatures within range. On a hit, a creature takes 1dY Lightning damage, where Y is the largest even number that is equal to or lower than your Intuition Value. On a success with a cost, it takes half damage. On a critical failure, you take 1d4 Lightning damage. Alternatively, you power or fry a machine that relies on electricity with a successful Magic check (DT determined by the Reckoner).
 
 **Mend.** A creature you touch (possibly yourself) regains Xd4 hit points unless it is dying, where X is your Intuition modifier. It cannot benefit from this spell again before it benefits from a Break or Rest.
 
@@ -353,7 +355,7 @@ The following is a list of Invocations. After you cast an Invocation, you must s
 
 **Exhaust.** A creature you can see within range loses a number of Stamina Points equal to your Intuition Modifier.
 
-**Fireball.** Make an attack against a creature you can see within range. On a hit, it takes Fire damage equal to 6d12 and starts Burning. On a success with a cost, it takes half damage only.
+**Fireball.** Make an attack against a creature you can see within range. On a hit, it takes Fire damage equal to 6d6 and starts Burning. On a success with a cost, it takes half damage only.
 
 **Invisibility.** You become Invisible until you attack or cast a spell.
 
@@ -364,7 +366,7 @@ The following is a list of Invocations. After you cast an Invocation, you must s
 **Transform.** You transform into another creature the same size as you and with the same arrangement of limbs that you have. You decide what you look and sound like, though none of your game statistics change. Your clothing and equipment are not affected. Until your next Rest, you can transform again as an Action. The spell ends if you transform back to your true form.
 
 ## Sorceries
-The following is a list of Sorceries. After you cast a Sorcery, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure. Once you cast a Sorcery, you can't do it again until you finish a Rest.
+The following is a list of Sorceries. After you cast a Sorcery, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure. Once you cast a Sorcery, you can't cast a Sorcery again until you benefit from a Break or Rest.
 
 **Heal.** A number of creatures equal to your Intuition Value that you can see within range regain missing Hit Points until they're back to full. You can also target yourself.
 
