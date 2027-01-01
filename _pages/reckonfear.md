@@ -349,7 +349,7 @@ The following is a list of Incantations. You can't cast the same Incantation two
 
 **Leech.** A creature you can see within range takes Xd6 Withering damage and you regain half as many hit points (rounded down), where X is your Intuition modifier. On a Success with a Cost, it takes half damage only.
 
-**Propel.** You propel a small object within range to hit a target. Make an attack against a creature or object you can see within range. On a hit, both the target and the propelled object take 2d12 Blunt damage.
+**Propel.** You propel a small object within range to hit a target. Make an attack against a creature or object you can see within range. On a hit, both the target and the propelled object take 2d12 Blunt damage. On a Success with a Cost, they take half damage.
 
 **Windstride.** As a Sleight, you cause the wind to boost you as you run. Your current speed is tripled until the end of your turn.
 
