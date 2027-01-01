@@ -127,27 +127,27 @@ Your hit points can be rolled or fixed, consult the following table.
 **Formula.** The formula for Rolled Hit Points is `Resilience Value + XdY` where X is your Resilience Modifier and Y is the highest even number that is equal to or lower than your Resilience Value (minimum of 4 in order to roll a die). Fixed Hit Points are based on the average roll of the Rolled Hit Points (rounded up).
 
 ## Skills
-There are 24 skills, each linked to a Character Attribute. You can choose 7 skills to gain competence in. You cannot gain competence in a skill if the respective Attribute Value is lower than 4.
+There are 24 skills, each linked to a Character Attribute or two (if it is linked to two, choose whichever is higher). You can choose 7 skills to gain competence in. You cannot gain competence in a skill if the respective Attribute Value is lower than 4.
 
 | Skill | Attribute | Description |
 | :---- | :---- | :---- |
-| Acclaim | Grit | Your ability to appeal to the public and gain respect. |
+| Acclaim | Charisma / Grit | Your ability to appeal to the public and gain respect. |
 | Awareness | Intuition | Your ability to notice your surroundings and spot unusual or hidden details. |
 | Brawn | Strength | Your ability to hit hard and operate Brawn weaponry. |
 | Channelling | Willpower | Your ability to sustain ongoing spells under duress. |
-| Coercion | Grit | Your ability to force your will upon others. |
-| Composure | Grit | Your ability to remain in control and stay calm under pressure. |
+| Coercion | Charisma / Grit | Your ability to force your will upon others. |
+| Composure | Grit / Willpower | Your ability to remain in control and stay calm under pressure. |
 | Covertness | Charisma | Your ability to blend in, hide in plain sight, and mask your intentions. |
 | Deceit | Charisma | Your ability to convincingly tell lies and omit important details. |
-| Deduction | Knowledge | Your ability to deduce information from observations and reasoning. |
+| Deduction | Intuition / Knowledge | Your ability to deduce information from observations and reasoning. |
 | Endurance | Resilience | Your ability to run long distances or perform other demanding tasks for an extended period of time. |
 | Exertion | Strength | Your ability to exert force in order to overcome obstacles or perform tasks. |
-| Fortitude | Willpower | Your ability to withstand mental attacks and resist negative magical effects. |
-| Judgement | Intuition | Your ability to discern honesty from deception. |
+| Fortitude | Grit / Willpower | Your ability to withstand mental attacks and resist negative magical effects. |
+| Judgement | Intuition / Knowledge | Your ability to discern honesty from deception. |
 | Magic | Willpower | Your ability to bend reality to do your bidding. |
 | Mobility | Agility | Your ability to move quickly and maneuver through the environment. |
 | Occultism | Knowledge | Your ability to perceive and understand the occult. |
-| Persuasion | Charisma | Your ability to convince others in good faith. |
+| Persuasion | Charisma / Grit | Your ability to convince others in good faith. |
 | Precision | Agility | Your ability to hit the mark and operate Precision weaponry. |
 | Recall | Knowledge | Your ability to remember important details. |
 | Resistance | Strength | Your ability to stand your ground and withstand physical adversity. |
@@ -308,7 +308,7 @@ The following is a list of Jinxes.
 
 **Barrier.** As a Sleight, you create a barrier of arcane energy to protect a creature you can see within range (or yourself). The creature's DR is increased by your Intuition Modifier (to a maximum of 12) until the end of its next turn.
 
-**Chill.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d8 Frost damage and the DT of the next attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a Success with a Cost, it takes half damage only. Alternatively, you cause a layer of frost to engulf a small object you can see within range as a Sleight. If you chill a melee weapon in this way, it deals an additional 1d8 Frost damage on the next attack made with it until the end of your next turn.
+**Chill.** A creature you can see within range takes 1d8 Frost damage and the DT of the next attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a Success with a Cost, it takes half damage only. Alternatively, you cause a layer of frost to engulf a small object you can see within range as a Sleight. If you chill a melee weapon in this way, it deals an additional 1d8 Frost damage on the next attack made with it until the end of your next turn.
 
 **Crackle.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d12 Lightning damage. On a Success with a Cost, it takes half damage. On a Critical Failure, you take 1d4 Lightning damage. Alternatively, you power or fry a machine that relies on electricity with a successful Magic check (DT determined by the Reckoner).
 
@@ -335,7 +335,7 @@ The following is a list of Jinxes.
 **Whisper.** As a Sleight, you whisper a short message that a creature you can see within range hears in its mind. You must be able to whisper the message in 10 seconds or less.
 
 ### Incantations
-The following is a list of Incantations. You can't cast an Incantation if you cast a spell last turn.
+The following is a list of Incantations. You can't cast an Incantation if you cast a non-Jinx spell last turn.
 
 **Arcane Missile.** Make an attack against a creature you can see within range. On a hit, that creature takes 3dY Puncture damage where Y is the largest even number that is equal to or lower than your Intuition Value. On a Success with a Cost, it takes half damage.
 
@@ -354,7 +354,7 @@ The following is a list of Incantations. You can't cast an Incantation if you ca
 **Windstride.** As a Sleight, you cause the wind to boost you as you run. Your current speed is tripled until the end of your turn.
 
 ### Invocations
-The following is a list of Invocations. You can't cast an Invocation if you cast a spell last turn. After you cast an Invocation, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure.
+The following is a list of Invocations. You can't cast an Invocation if you cast a non-Jinx spell last turn. After you cast an Invocation, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure.
 
 **Conjuration.** You create a large or smaller inanimate object in an unoccupied space you can see within range. It looks completely ordinary, has no monetary value, and disappears after you finish a Rest or cast this spell again. Alternatively, you can conjure a weapon in your hands as a Sleight.
 
@@ -373,7 +373,7 @@ The following is a list of Invocations. You can't cast an Invocation if you cast
 **Transform.** You transform into another creature the same size as you and with the same arrangement of limbs that you have. You decide what you look and sound like, though none of your game statistics change. Your clothing and equipment are not affected. Until your next Break or Rest, you can transform again as an Action. The spell ends if you transform back to your true form (no action required).
 
 ### Sorceries
-The following is a list of Sorceries. You can't cast a Sorcery if you cast a spell last turn. After you cast a Sorcery, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure. Once you cast a Sorcery, you can't cast a Sorcery again until you benefit from a Break or Rest.
+The following is a list of Sorceries. You can't cast a Sorcery if you cast a non-Jinx spell last turn. After you cast a Sorcery, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure. Once you cast a Sorcery, you can't cast a Sorcery again until you benefit from a Break or Rest.
 
 **Heal.** A creature you can see within range regains missing Hit Points until it's back to full. You can also target yourself.
 
