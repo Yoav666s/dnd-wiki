@@ -127,11 +127,10 @@ Your hit points can be rolled or fixed, consult the following table.
 **Formula.** The formula for Rolled Hit Points is `Resilience Value + XdY` where X is your Resilience Modifier and Y is the highest even number that is equal to or lower than your Resilience Value (minimum of 4 in order to roll a die). Fixed Hit Points are based on the average roll of the Rolled Hit Points (rounded up).
 
 ## Skills
-There are 24 skills, each linked to a Character Attribute or two (if it is linked to two, choose whichever is higher). You can choose 7 skills to gain competence in. You cannot gain competence in a skill if the respective Attribute Value is lower than 4.
+There are 23 skills, each linked to a Character Attribute or two (if it is linked to two, choose whichever is higher). You can choose 7 skills to gain competence in. You cannot gain competence in a skill if the respective Attribute Value is lower than 4.
 
 | Skill | Attribute | Description |
 | :---- | :---- | :---- |
-| Acclaim | Charisma / Grit | Your ability to appeal to the public and gain respect. |
 | Awareness | Intuition | Your ability to notice your surroundings and spot unusual or hidden details. |
 | Brawn | Strength | Your ability to hit hard and operate Brawn weaponry. |
 | Channelling | Willpower | Your ability to sustain ongoing spells under duress. |
@@ -147,7 +146,7 @@ There are 24 skills, each linked to a Character Attribute or two (if it is linke
 | Magic | Willpower | Your ability to bend reality to do your bidding. |
 | Mobility | Agility | Your ability to move quickly and maneuver through the environment. |
 | Occultism | Knowledge | Your ability to perceive and understand the occult. |
-| Persuasion | Charisma / Grit | Your ability to convince others in good faith. |
+| Persuasion | Charisma | Your ability to convince others in good faith. |
 | Precision | Agility | Your ability to hit the mark and operate Precision weaponry. |
 | Recall | Knowledge | Your ability to remember important details. |
 | Resistance | Strength | Your ability to stand your ground and withstand physical adversity. |
