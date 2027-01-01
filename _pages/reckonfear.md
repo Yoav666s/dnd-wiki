@@ -12,7 +12,7 @@ Reckonfear is a brand new TTRPG system for low fantasy settings. The game master
 # Basic Rules
 
 ## Capability Checks
-In Reckonfear, you roll a d20 when you attempt to do something that might fail or is linked to a certain Attribute (the Value of which is between 2\~12). Your goal is to hit the number 10 on the die, or get as close to it as you can. A 10 is a critical success, an 8-9 or an 11-12 is a normal success, and a 7 or 13 is a success but with a cost. 2\~6 and 14\~19 is a failure, while 1 and 20 are a critical failure.
+In Reckonfear, you roll a d20 when you attempt to do something that might fail or is linked to a certain Attribute (the Value of which is between 2\~12). Your goal is to hit the number 10 on the die, or get as close to it as you can. A 10 is a Critical Success, an 8-9 or an 11-12 is a normal Success, and a 7 or 13 is a Success but with a Cost. 2\~6 and 14\~19 is a failure, while 1 and 20 are a critical failure.
 
 | 1\~6 | 7 | 8\~12 | 13 | 14\~20 |
 | :---: | :---: | :---: | :---: | :---: |
@@ -196,24 +196,24 @@ There is a number of Actions you can take, detailed below.
 ## Sleights
 There is a number of things you can do that don't count as a full action, detailed below. You can only use one Sleight in a given turn.
 
-**Feint.** Make a Deceit check contested with the target's Judgement. On a success, the target's DR is reduced by 1 against your next attack this turn. A critical success reduces the target's DR by 2. A success with a cost counts as a failure.
+**Feint.** Make a Deceit check contested with the target's Judgement. On a Success, the target's DR is reduced by 1 against your next attack this turn. A Critical Success reduces the target's DR by 2. A Success with a Cost counts as a failure.
 
 **Magic.** Cast a spell that can be cast as a Sleight.
 
 **Offhand Attack.** If you took the Attack action and made at least one attack with a Light weapon, you can make one offhand attack with a different Light weapon you're holding as a Sleight. Alternatively, if you took the Attack action and made at least one Unarmed attack, you can make an extra Unarmed attack with your other hand.
 
-**Sprint.** Make a Mobility check with Inverse Difficulty based on your Resilience modifier. On a success, double your speed. On failure, increase your speed by your Agility modifier. On a critical success, triple your speed. On a critical failure, increase your speed by half your Agility modiifer.
+**Sprint.** Make a Mobility check with Inverse Difficulty based on your Resilience modifier. On a Success, double your speed. On failure, increase your speed by your Agility modifier. On a Critical Success, triple your speed. On a critical failure, increase your speed by half your Agility modiifer.
 
 ## Special Actions
 There are special actions that don't require an Action or a Sleight. You can take one Special Action per turn.
 
-**Blend In.** Blend in a crowd or the environment. You can make a Covertness check contested with another creature's Awareness, if that creature is looking at you. On success, you become Unseen by that creature. If multiple creatures are looking at you, you make the check with Inverse Difficulty based on your Agility.
+**Blend In.** Blend in a crowd or the environment. You can make a Covertness check contested with another creature's Awareness, if that creature is looking at you. On Success, you become Unseen by that creature. If multiple creatures are looking at you, you make the check with Inverse Difficulty based on your Agility.
 
 **Draw.** Draw a weapon or two.
 
 **Hide.** If you are Unseen, you can make a Stealth check with Inverse Difficulty based on your Agility to become Hidden.
 
-**Investigate.** Make a Scrutiny check to investigate a creature or the environment. If you investigate a creature, the check is contested with the creature's Deceit or Persuasion (depending on the situation and what you're looking for). On success, you learn one piece of information about the creature or the environment.
+**Investigate.** Make a Scrutiny check to investigate a creature or the environment. If you investigate a creature, the check is contested with the creature's Deceit or Persuasion (depending on the situation and what you're looking for). On Success, you learn one piece of information about the creature or the environment.
 
 **Recall.** Make a Recall check to learn one general piece of information about a creature or the environment. The Reckoner decides what the DT is depending on the situation and your Position, and if a roll is even necessary.
 
@@ -300,18 +300,21 @@ Unless stated otherwise, a continuous spell's duration ends when you take a Brea
 ## Spell Range
 The range of your spells equals to twice your Intuition modifier plus 4.
 
-## Jinxes
+## List of Spells
+The following is a list of basic spells.
+
+### Jinxes
 The following is a list of Jinxes.
 
 **Barrier.** As a Sleight, you create a barrier of arcane energy to protect a creature you can see within range (or yourself). The creature's DR is increased by your Intuition Modifier (to a maximum of 12) until the end of its next turn.
 
-**Chill.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d8 Frost damage and the DT of the next attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a success with a cost, it takes half damage only. Alternatively, you cause a layer of frost to engulf a small object you can see within range as a Sleight. If you chill a melee weapon in this way, it deals an additional 1d8 Frost damage on the next attack made with it until the end of your next turn.
+**Chill.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d8 Frost damage and the DT of the next attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a Success with a Cost, it takes half damage only. Alternatively, you cause a layer of frost to engulf a small object you can see within range as a Sleight. If you chill a melee weapon in this way, it deals an additional 1d8 Frost damage on the next attack made with it until the end of your next turn.
 
-**Crackle.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d12 Lightning damage. On a success with a cost, it takes half damage. On a critical failure, you take 1d4 Lightning damage. Alternatively, you power or fry a machine that relies on electricity with a successful Magic check (DT determined by the Reckoner).
+**Crackle.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d12 Lightning damage. On a Success with a Cost, it takes half damage. On a critical failure, you take 1d4 Lightning damage. Alternatively, you power or fry a machine that relies on electricity with a Successful Magic check (DT determined by the Reckoner).
 
-**Drain.** A creature you can see within range takes 1d6 Withering damage and you regain half as many hit points (rounded down). On a success with a cost, it takes half damage only.
+**Drain.** A creature you can see within range takes 1d6 Withering damage and you regain half as many hit points (rounded down). On a Success with a Cost, it takes half damage only.
 
-**Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or more of your free hands. While you hold a flame, you can hurl one or more flames at a creature within range as an action, extinguishing it from your hand. Make an attack against a creature of your choice for each flame you're hurling. On a hit, a creature takes 1d6 Fire damage and starts burning. On a success with a cost, it takes half damage only. On a critical failure, you take 1d4 Fire damage.
+**Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or more of your free hands. While you hold a flame, you can hurl one or more flames at a creature within range as an action, extinguishing it from your hand. Make an attack against a creature of your choice for each flame you're hurling. On a hit, a creature takes 1d6 Fire damage and starts burning. On a Success with a Cost, it takes half damage only. On a critical failure, you take 1d4 Fire damage.
 
 **Flicker.** You become Invisible as an idle, illusory image of you appears in your space. You remain Invisible until the start of your next turn or until someone touches your illusion. When you become visible again, the illusion disappears and it will seem as if you had translocated to your current position.
 
@@ -321,7 +324,7 @@ The following is a list of Jinxes.
 
 **Mend.** A creature you touch (possibly yourself) regains Xd4 hit points, where X is your Intuition modifier. It cannot benefit from this spell again before it benefits from a Break or Rest.
 
-**Minor Telekinesis.** As a Sleight, you manipulate a small object (such as a paperweight) or mechanism (such as an unlocked door handle). You can utilize it, topple it over, or move it to a place within range (possibly to your or another creature's hand). The object moves too slowly to deal damage unless you drop it a distance of 1 or more squares or hexagons as an Action; make an attack against the creature or object. On a hit, both the manipulated object and the target take 1d4 Blunt damage per square or hexagon. You can keep the object at a height equal to your Intuition modifier above the ground (if it is +0, you can only topple over objects or drag them across the ground). Alternatively, as an Action, if you're competent in the Precision skill, you can operate a small Precision weapon (such as a pistol or a dagger) to make 1 attack. The Competence die you roll is based on your Willpower Value.
+**Minor Telekinesis.** As a Sleight, you manipulate a small object (such as a paperweight) or mechanism (such as an unlocked door handle). You can utilize it, topple it over, or move it to a place within range (possibly to your or another creature's hand). The object moves too slowly to deal damage unless you drop it a distance of 1 or more spaces as an Action; make an attack against the creature or object. On a hit, both the manipulated object and the target take 1d4 Blunt damage per space. You can keep the object at a height equal to your Intuition modifier above the ground (if it is +0, you can only topple over objects or drag them across the ground). Alternatively, as an Action, if you're competent in the Precision skill, you can operate a small Precision weapon (such as a pistol or a dagger) to make 1 attack. The Competence die you roll is based on your Willpower Value.
 
 **Puff of Smoke.** You create a puff of smoke that fills a sphere centered on you with a radius equal to your Spell Range. The smoke disperses at the start of your next turn. Every creature (including you) that enters the area or starts its turn there must succeed an Awareness check contested by your Magic or become Blinded until the smoke is gone or it exits the area.
 
@@ -331,50 +334,50 @@ The following is a list of Jinxes.
 
 **Whisper.** As a Sleight, you whisper a short message that a creature you can see within range hears in its mind. You must be able to whisper the message in 10 seconds or less.
 
-## Incantations
+### Incantations
 The following is a list of Incantations. You can't cast the same Incantation two turns in a row.
 
-**Arcane Missile.** Make an attack against a creature you can see within range. On a hit, that creature takes 3dY Puncture damage where Y is the largest even number that is equal to or lower than your Intuition Value. On a success with a cost, it takes half damage.
+**Arcane Missile.** Make an attack against a creature you can see within range. On a hit, that creature takes 3dY Puncture damage where Y is the largest even number that is equal to or lower than your Intuition Value. On a Success with a Cost, it takes half damage.
 
 **Befuddle.** A creature you can see within range is confused, and spends its next action doing nothing.
 
-**Blink.** As a Sleight, you translocate to an unoccupied space you can see within range. The DT of the next attack you make is reduced by 2 (to a minimum of 2) unless you use your movement.
+**Blink.** As a Sleight, you translocate to an unoccupied space you can see within range. The DT of the next attack you make this turn is reduced by 2 (to a minimum of 2) unless you use your movement.
 
-**Fire Bolt.** Make an attack against a creature you can see within range. On a hit, that creature takes 3d6 Fire damage and starts Burning. On a success with a cost, it takes half damage only. On a critical failure, you take 1d4 Fire damage.
+**Fire Bolt.** Make an attack against a creature you can see within range. On a hit, that creature takes 3d6 Fire damage and starts Burning. On a Success with a Cost, it takes half damage only. On a critical failure, you take 1d4 Fire damage.
 
-**Frostbite.** A layer of frost forms around a creature you can see within range. The target takes 2d8 Frost damage and the DT of every attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a success with a cost, it takes half damage only.
+**Frostbite.** A layer of frost forms around a creature you can see within range. The target takes 2d8 Frost damage and the DT of every attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a Success with a Cost, it takes half damage only.
 
-**Leech.** A creature you can see within range takes Xd6 Withering damage and you regain half as many hit points (rounded down), where X is your Intuition modifier. On a success with a cost, it takes half damage only.
+**Leech.** A creature you can see within range takes Xd6 Withering damage and you regain half as many hit points (rounded down), where X is your Intuition modifier. On a Success with a Cost, it takes half damage only.
 
 **Propel.** You propel a small object within range to hit a target. Make an attack against a creature or object you can see within range. On a hit, both the target and the propelled object take 2d12 Blunt damage.
 
 **Windstride.** As a Sleight, you cause the wind to boost you as you run. Your current speed is tripled until the end of your turn.
 
-## Invocations
+### Invocations
 The following is a list of Invocations. After you cast an Invocation, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure. You can't cast the same Invocation two turns in a row.
 
 **Conjuration.** You create a large or smaller inanimate object in an unoccupied space you can see within range. It looks completely ordinary, has no monetary value, and disappears after you finish a Rest or cast this spell again. Alternatively, you can conjure a weapon in your hands as a Sleight.
 
-**Exhaust.** A creature you can see within range loses a number of Stamina Points equal to your Intuition Modifier.
+**Exhaust.** A creature you can see within range loses a number of Stamina Points equal to your Intuition Modifier and you take Xd4 Withering damage, where X is your Intuition modifier (you only take damage on a Success).
 
-**Fireball.** Make an attack against a creature you can see within range. On a hit, it takes Fire damage equal to 7d6 and starts Burning. On a success with a cost, it takes half damage only.
+**Fireball.** Make an attack against a creature you can see within range. On a hit, it takes Fire damage equal to 7d6 and starts Burning. On a Success with a Cost, it takes half damage only.
 
 **Invisibility.** You become Invisible until you attack or cast a spell.
 
 **Restore.** A creature you can see within range (or yourself) regains XdY missing Hit Points where X is your Intuition Modifier and Y is the largest even number that is equal to or lower than your Intuition Value.
 
-**Telekinesis.** You manipulate a large or smaller creature or object you can see within range. You can pose it, utilize it, topple it over, or move it to a place within range. The object or creature moves too slowly to deal damage unless you drop it a distance of 1 or more squares or hexagons; make an attack against the creature or object. On a hit, both the manipulated creature or object and the target take 1dY Blunt damage per square or hexagon, where Y is 4 for a small creature or object, 8 for a medium creature or object, and 12 for a large creature or object. Unless you drop the creature or object, you maintain control over it for 1 minute.
+**Telekinesis.** You manipulate a large or smaller creature or object you can see within range. When you cast this spell and as an action on your subsequent turns, you can pose it, utilize it, topple it over, or move it to a place within range. The object or creature moves too slowly to deal damage unless you drop it a distance of 1 or more spaces; make an attack against the creature or object. On a hit, both the manipulated creature or object and the target take 1dZ Blunt damage per space, where Z is 4 for a small creature or object, 8 for a medium creature or object, and 12 for a large creature or object. Unless you drop the creature or object, you maintain control over it for 1 minute, but repeat the contested Magic check at the start of each of your subsequent turns.
 
 **Transform.** You transform into another creature the same size as you and with the same arrangement of limbs that you have. You decide what you look and sound like, though none of your game statistics change. Your clothing and equipment are not affected. Until your next Rest, you can transform again as an Action. The spell ends if you transform back to your true form.
 
-## Sorceries
+### Sorceries
 The following is a list of Sorceries. After you cast a Sorcery, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure. Once you cast a Sorcery, you can't cast a Sorcery again until you benefit from a Break or Rest.
 
 **Heal.** A creature you can see within range regains missing Hit Points until it's back to full. You can also target yourself.
 
 **Greater Invisibility.** As a Sleight, you become Invisible until you attack or cast a spell. For 1 minute, you can use a Sleight to regain this invisibility.
 
-**Mind Control.** A creature you can see within range bends to your will and obeys your mental commands for 1 minute. You repeat the contested Magic check whenever it takes damage, ending the effect on a failure or success with a cost.
+**Mind Control.** A creature you can see within range bends to your will and obeys your mental commands for 1 minute. You repeat the contested Magic check whenever it takes damage, ending the effect on a failure or Success with a Cost.
 
 **Translocation.** You and a number of willing creatures equal to up to your Intuition Value that you can see within range translocate to a place you've been to before.
 
@@ -393,13 +396,13 @@ The following is a list of conditions that a creature may acquire.
 
 **Invisible.** The creature is Unseen. DTs of attacks and Stealth checks are reduced by 6 instead of 2 (to a minimum of 2). DR is increased by 6 instead of 2 (to a maximum of 12).
 
-**Poisoned.** The creature is poisoned and at the end of each of its turns, it must succeed a Vigor check with Inverse Difficulty based on its Resilience (success with a cost counts as a failure) or lose a Stamina Point. On a critical failure, the creature loses 2 Stamina Points. If it has no remaining Stamina points, it takes 1d12 Poison damage on a failure, 2d12 Poison damage on a critical failure, and half damage on a success with a cost (rounded down).
+**Poisoned.** The creature is poisoned and at the end of each of its turns, it must succeed a Vigor check with Inverse Difficulty based on its Resilience (Success with a Cost counts as a failure) or lose a Stamina Point. On a critical failure, the creature loses 2 Stamina Points. If it has no remaining Stamina points, it takes 1d12 Poison damage on a failure, 2d12 Poison damage on a critical failure, and half damage on a Success with a Cost (rounded down).
 
 **Prone.** The creature is lying on the ground, can't make physical attacks, and its DR is halved (rounded down). To get up, it can expend 3 movement squares or hexagons. A Prone creature can crawl at half speed (rounded down).
 
-**Stupored.** The creature is drunk or otherwise intoxicated. Its movement speed is halved (rounded down), and it can't use Magic on its turn unless it succeeds a Channeling check with Inverse Difficulty based on its Resilience (success with a cost counts as a failure). The DT of Precision checks it makes is increased by 2 (to a maximum of 12).
+**Stupored.** The creature is drunk or otherwise intoxicated. Its movement speed is halved (rounded down), and it can't use Magic on its turn unless it succeeds a Channeling check with Inverse Difficulty based on its Resilience (Success with a Cost counts as a failure). The DT of Precision checks it makes is increased by 2 (to a maximum of 12).
 
-**Terrified.** The creature is terrified and the DT of attacks it makes is increased by 2 (to a maximum of 12). The creature can't use Magic on its turn unless it succeeds a Composure check with Inverse Difficulty based on its Willpower (success with a cost counts as a failure, critical success ends the effect). On failure, the Action or Sleight is wasted. If the creature didn't use Magic on its turn, it can make a Composure check with the triggering DT to end the effect (success with a cost counts as a regular success).
+**Terrified.** The creature is terrified and the DT of attacks it makes is increased by 2 (to a maximum of 12). The creature can't use Magic on its turn unless it succeeds a Composure check with Inverse Difficulty based on its Willpower (Success with a Cost counts as a failure, Critical Success ends the effect). On failure, the Action or Sleight is wasted. If the creature didn't use Magic on its turn, it can make a Composure check with the triggering DT to end the effect (Success with a Cost counts as a regular Success).
 
 **Unseen.** No one is looking at the creature. DTs of attacks and Stealth checks are reduced by 2 (to a minimum of 2). DR is increased by 2 (to a maximum of 12).
 
@@ -480,7 +483,7 @@ In Reckonfear, Associates progress through Milestones Leveling.
 **Spells.** If the Associate can cast spells and has competence in Occultism, the player can replace a number of known spells equal to the Associate's Knowledge modifier with different ones that are available to them.
 
 # Death
-When you have 0 Hit Points and at least 1 Stamina Point, you are Dying, hanging onto life by a thread. At the start of each of your turns, you make a Vitality check. If you succeed, you are no longer Dying. After a failure, you lose 1 Stamina Point. A critical success brings you back to 1 Hit Point. A critical failure causes you to lose 2 Stamina Points. A success with a cost counts will stabilize you, but you still lose 1 Stamina Point. Whenever you take damage while you're at 0 hit points, you lose 1 Stamina Point. If you run out of Stamina Points while you're at 0 Hit Points, you die.
+When you have 0 Hit Points and at least 1 Stamina Point, you are Dying, hanging onto life by a thread. At the start of each of your turns, you make a Vitality check. If you succeed, you are no longer Dying. After a failure, you lose 1 Stamina Point. A Critical Success brings you back to 1 Hit Point. A critical failure causes you to lose 2 Stamina Points. A Success with a Cost counts will stabilize you, but you still lose 1 Stamina Point. Whenever you take damage while you're at 0 hit points, you lose 1 Stamina Point. If you run out of Stamina Points while you're at 0 Hit Points, you die.
 
 # Example Builds
 The following are examples for legal, optimized builds.
