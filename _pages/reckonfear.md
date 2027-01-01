@@ -305,7 +305,7 @@ The following is a list of Jinxes.
 
 **Barrier.** As a Sleight, you create a barrier of arcane energy to protect a creature you can see within range (or yourself). The creature's DR is increased by your Intuition Modifier (to a maximum of 12) until the end of its next turn.
 
-**Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or both hands. While you hold a flame, Unarmed attacks you make with it deal an additional 1d4 Fire damage and cause the target to start Burning.
+**Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or both hands. While you hold a flame, Unarmed attacks you make with it deal an additional 1d4 Fire damage and cause the target to start Burning on a hit.
 
 **Flicker.** You become Invisible as an idle, illusory image of you appears in your space. You remain Invisible until the start of your next turn or until someone touches your illusion. When you become visible again, the illusion disappears and it will seem as if you had translocated to your current position.
 
@@ -321,7 +321,7 @@ The following is a list of Jinxes.
 
 **Puff of Smoke.** You create a puff of smoke that fills a sphere centered on you with a radius equal to your Spell Range. The smoke disperses at the start of your next turn. Every creature (including you) that enters the area or starts its turn there must succeed an Awareness check or become Blinded until the smoke is gone or it exists the area.
 
-**Snatch.** As a Sleight, you translocate a small object within range that isn't being worn or carried by another creature to one of your free hands. You must be able to see the item or know where it is.
+**Snatch/Stow.** As a Sleight, you translocate a small object you can see within range that isn't being worn or carried by another creature to one of your free hands. Alternatively, as a sleight, you translocate a small object you're holding to a pocket, satchel, or somewhere else on your person.
 
 **Stumble.** As a Sleight, you cause a creature you can see within range to stumble as it walks or runs, halving its movement Speed until the end of its next turn (rounded down).
 
