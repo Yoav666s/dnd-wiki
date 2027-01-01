@@ -335,7 +335,7 @@ The following is a list of Jinxes.
 **Whisper.** As a Sleight, you whisper a short message that a creature you can see within range hears in its mind. You must be able to whisper the message in 10 seconds or less.
 
 ### Incantations
-The following is a list of Incantations. You can't cast the same Incantation two turns in a row.
+The following is a list of Incantations. You can't cast an Incantation if you cast a spell last turn.
 
 **Arcane Missile.** Make an attack against a creature you can see within range. On a hit, that creature takes 3dY Puncture damage where Y is the largest even number that is equal to or lower than your Intuition Value. On a Success with a Cost, it takes half damage.
 
@@ -354,7 +354,7 @@ The following is a list of Incantations. You can't cast the same Incantation two
 **Windstride.** As a Sleight, you cause the wind to boost you as you run. Your current speed is tripled until the end of your turn.
 
 ### Invocations
-The following is a list of Invocations. After you cast an Invocation, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure. You can't cast the same Invocation two turns in a row.
+The following is a list of Invocations. You can't cast an Invocation if you cast a spell last turn. After you cast an Invocation, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure.
 
 **Conjuration.** You create a large or smaller inanimate object in an unoccupied space you can see within range. It looks completely ordinary, has no monetary value, and disappears after you finish a Rest or cast this spell again. Alternatively, you can conjure a weapon in your hands as a Sleight.
 
@@ -373,7 +373,7 @@ The following is a list of Invocations. After you cast an Invocation, you must s
 **Transform.** You transform into another creature the same size as you and with the same arrangement of limbs that you have. You decide what you look and sound like, though none of your game statistics change. Your clothing and equipment are not affected. Until your next Break or Rest, you can transform again as an Action. The spell ends if you transform back to your true form (no action required).
 
 ### Sorceries
-The following is a list of Sorceries. After you cast a Sorcery, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure. Once you cast a Sorcery, you can't cast a Sorcery again until you benefit from a Break or Rest.
+The following is a list of Sorceries. You can't cast a Sorcery if you cast a spell last turn. After you cast a Sorcery, you must succeed a Channelling check with Inverse Difficulty based on your Resilience or lose a Stamina Point. A Success with a Cost counts as a Failure. Once you cast a Sorcery, you can't cast a Sorcery again until you benefit from a Break or Rest.
 
 **Heal.** A creature you can see within range regains missing Hit Points until it's back to full. You can also target yourself.
 
