@@ -12,7 +12,7 @@ Reckonfear is a brand new TTRPG system for low fantasy settings. The game master
 # Basic Rules
 
 ## Capability Checks
-In Reckonfear, you roll a d20 when you attempt to do something that might fail or is linked to a certain Attribute (the Value of which is between 2\~12). Your goal is to hit the number 10 on the die, or get as close to it as you can. A 10 is a Critical Success, an 8-9 or an 11-12 is a normal Success, and a 7 or 13 is a Success but with a Cost. 2\~6 and 14\~19 is a Failure, while 1 and 20 are a critical Failure.
+In Reckonfear, you roll a d20 when you attempt to do something that might fail or is linked to a certain Attribute (the Value of which is between 2\~12). Your goal is to hit the number 10 on the die, or get as close to it as you can. A 10 is a Critical Success, an 8-9 or an 11-12 is a normal Success, and a 7 or 13 is a Success but with a Cost. 2\~6 and 14\~19 is a Failure, while 1 and 20 are a Critical Failure.
 
 | 1\~6 | 7 | 8\~12 | 13 | 14\~20 |
 | :---: | :---: | :---: | :---: | :---: |
@@ -30,7 +30,7 @@ Sometimes, the Reckoner will ask you to roll with difficulty. That means you rol
 
 **Inverse Difficulty.** Some things will require making a check with Inverse Difficulty based on one of your ability Attributes. The DT is `14 – the Ability Attribute`. If the DT is odd, subtract 1 from it.
 
-**Overshooting.** You might roll a 2 on the d20 and a 4 on the Difficulty Die, resulting in --2. This is where the d12 and d10 become valuable. Normally you wouldn't want to risk rolling a 10 or higher, but in this case it will give you a fighting chance. Otherwise, a negative result or a result that's higher than 20 is a standard critical Failure.
+**Overshooting.** You might roll a 2 on the d20 and a 4 on the Difficulty Die, resulting in --2. This is where the d12 and d10 become valuable. Normally you wouldn't want to risk rolling a 10 or higher, but in this case it will give you a fighting chance. Otherwise, a negative result or a result that's higher than 20 is a standard Critical Failure.
 
 **Who Rolls the Difficulty Die?** The person who rolls the d20.
 
@@ -202,7 +202,7 @@ There is a number of things you can do that don't count as a full action, detail
 
 **Offhand Attack.** If you took the Attack action and made at least one attack with a Light weapon, you can make one offhand attack with a different Light weapon you're holding as a Sleight. Alternatively, if you took the Attack action and made at least one Unarmed attack, you can make an extra Unarmed attack with your other hand.
 
-**Sprint.** Make a Mobility check with Inverse Difficulty based on your Resilience modifier. On a Success, double your speed. On Failure, increase your speed by your Agility modifier. On a Critical Success, triple your speed. On a critical Failure, increase your speed by half your Agility modiifer.
+**Sprint.** Make a Mobility check with Inverse Difficulty based on your Resilience modifier. On a Success, double your speed. On Failure, increase your speed by your Agility modifier. On a Critical Success, triple your speed. On a Critical Failure, increase your speed by half your Agility modiifer.
 
 ## Special Actions
 There are special actions that don't require an Action or a Sleight. You can take one Special Action per turn.
@@ -233,11 +233,11 @@ The turn order in combat is determined by rolling initiative. To roll initiative
 ## Physical Attacks
 When you take the attack action on your turn, you can attack a number of times equal to your Grit Modifier. When you make a physical attack, whether it be with a Precision weapon (like a rapier or a pistol) or with your Brawn (a hammer, a fist, or a kick) you roll with a DT based on the opponent's DR. Watch out, if your Grit modifier is 0, you can't attack at all!
 
-**Critical Hit.** When you manage to hit exactly 10 after applying both the Difficulty Die and your Competence Die, you deal a critical hit. That means you deal maximum damage with the weapon or spell, then roll the dice and deal additional damage equal to the result. If you add an Attribute Modifier to the damage, you only add it once.
+**Critical Hit.** When you manage to hit exactly 10 after applying both the Difficulty Die and your Competence Die, you deal a Critical hit. That means you deal maximum damage with the weapon or spell, then roll the dice and deal additional damage equal to the result. If you add an Attribute Modifier to the damage, you only add it once.
 
 **Success with a Cost.** When you hit with a physical attack and succeed with a cost, you deal only half damage.
 
-**Critical Miss.** When you critically miss with a physical attack, your DR is lowered by 1 for the next attack the target makes against you. This effect accumulates if you critically miss more than once on your turn.
+**Critical Miss.** When you Critically miss with a physical attack, your DR is lowered by 1 for the next attack the target makes against you. This effect accumulates if you Critically miss more than once on your turn.
 
 ### Unarmed Attacks
 Unarmed attacks use the Brawn skill and deal damage equal to your Strength Modifier plus your Unarmed Die.
@@ -310,11 +310,11 @@ The following is a list of Jinxes.
 
 **Chill.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d8 Frost damage and the DT of the next attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a Success with a Cost, it takes half damage only. Alternatively, you cause a layer of frost to engulf a small object you can see within range as a Sleight. If you chill a melee weapon in this way, it deals an additional 1d8 Frost damage on the next attack made with it until the end of your next turn.
 
-**Crackle.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d12 Lightning damage. On a Success with a Cost, it takes half damage. On a critical Failure, you take 1d4 Lightning damage. Alternatively, you power or fry a machine that relies on electricity with a Successful Magic check (DT determined by the Reckoner).
+**Crackle.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d12 Lightning damage. On a Success with a Cost, it takes half damage. On a Critical Failure, you take 1d4 Lightning damage. Alternatively, you power or fry a machine that relies on electricity with a successful Magic check (DT determined by the Reckoner).
 
 **Drain.** A creature you can see within range takes 1d6 Withering damage and you regain half as many hit points (rounded down). On a Success with a Cost, it takes half damage only.
 
-**Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or more of your free hands. While you hold a flame, you can hurl one or more flames at a creature within range as an action, extinguishing it from your hand. Make an attack against a creature of your choice for each flame you're hurling. On a hit, a creature takes 1d6 Fire damage and starts burning. On a Success with a Cost, it takes half damage only. On a critical Failure, you take 1d4 Fire damage.
+**Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or more of your free hands. While you hold a flame, you can hurl one or more flames at a creature within range as an action, extinguishing it from your hand. Make an attack against a creature of your choice for each flame you're hurling. On a hit, a creature takes 1d6 Fire damage and starts burning. On a Success with a Cost, it takes half damage only. On a Critical Failure, you take 1d4 Fire damage.
 
 **Flicker.** You become Invisible as an idle, illusory image of you appears in your space. You remain Invisible until the start of your next turn or until someone touches your illusion. When you become visible again, the illusion disappears and it will seem as if you had translocated to your current position.
 
@@ -343,7 +343,7 @@ The following is a list of Incantations. You can't cast the same Incantation two
 
 **Blink.** As a Sleight, you translocate to an unoccupied space you can see within range. The DT of the next attack you make this turn is reduced by 2 (to a minimum of 2) unless you use your movement.
 
-**Fire Bolt.** Make an attack against a creature you can see within range. On a hit, that creature takes 3d6 Fire damage and starts Burning. On a Success with a Cost, it takes half damage only. On a critical Failure, you take 1d4 Fire damage.
+**Fire Bolt.** Make an attack against a creature you can see within range. On a hit, that creature takes 3d6 Fire damage and starts Burning. On a Success with a Cost, it takes half damage only. On a Critical Failure, you take 1d4 Fire damage.
 
 **Frostbite.** A layer of frost forms around a creature you can see within range. The target takes 2d8 Frost damage and the DT of every attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a Success with a Cost, it takes half damage only.
 
@@ -358,7 +358,7 @@ The following is a list of Invocations. After you cast an Invocation, you must s
 
 **Conjuration.** You create a large or smaller inanimate object in an unoccupied space you can see within range. It looks completely ordinary, has no monetary value, and disappears after you finish a Rest or cast this spell again. Alternatively, you can conjure a weapon in your hands as a Sleight.
 
-**Exhaust.** A creature you can see within range loses a number of Stamina Points equal to your Intuition Modifier and you take Xd4 Withering damage, where X is your Intuition modifier (you only take damage on a Success).
+**Exhaust.** A creature you can see within range loses a number of Stamina Points equal to your Intuition Modifier and you take Xd4 Withering damage, where X is your Intuition modifier (you only take this damage on a Success, Success with a Cost or a Critical Failure). On a Critical Success, the creature loses a number of Stamina Points equal to *twice* your Intuition modifier. On a Success with a Cost, it loses a number of Stamina Points equal to *half* your Intuition modifier (rounded down).
 
 **Fireball.** Make an attack against a creature you can see within range. On a hit, it takes Fire damage equal to 7d6 and starts Burning. On a Success with a Cost, it takes half damage only.
 
@@ -396,7 +396,7 @@ The following is a list of conditions that a creature may acquire.
 
 **Invisible.** The creature is Unseen. DTs of attacks and Stealth checks are reduced by 6 instead of 2 (to a minimum of 2). DR is increased by 6 instead of 2 (to a maximum of 12).
 
-**Poisoned.** The creature is poisoned and at the end of each of its turns, it must succeed a Vigor check with Inverse Difficulty based on its Resilience (Success with a Cost counts as a Failure) or lose a Stamina Point. On a critical Failure, the creature loses 2 Stamina Points. If it has no remaining Stamina points, it takes 1d12 Poison damage on a Failure, 2d12 Poison damage on a critical Failure, and half damage on a Success with a Cost (rounded down).
+**Poisoned.** The creature is poisoned and at the end of each of its turns, it must succeed a Vigor check with Inverse Difficulty based on its Resilience (Success with a Cost counts as a Failure) or lose a Stamina Point. On a Critical Failure, the creature loses 2 Stamina Points. If it has no remaining Stamina points, it takes 1d12 Poison damage on a Failure, 2d12 Poison damage on a Critical Failure, and half damage on a Success with a Cost (rounded down).
 
 **Prone.** The creature is lying on the ground, can't make physical attacks, and its DR is halved (rounded down). To get up, it can expend 3 movement squares or hexagons. A Prone creature can crawl at half speed (rounded down).
 
@@ -483,7 +483,7 @@ In Reckonfear, Associates progress through Milestones Leveling.
 **Spells.** If the Associate can cast spells and has competence in Occultism, the player can replace a number of known spells equal to the Associate's Knowledge modifier with different ones that are available to them.
 
 # Death
-When you have 0 Hit Points and at least 1 Stamina Point, you are Dying, hanging onto life by a thread. At the start of each of your turns, you make a Vitality check. If you succeed, you are no longer Dying. After a Failure, you lose 1 Stamina Point. A Critical Success brings you back to 1 Hit Point. A critical Failure causes you to lose 2 Stamina Points. A Success with a Cost counts will stabilize you, but you still lose 1 Stamina Point. Whenever you take damage while you're at 0 hit points, you lose 1 Stamina Point. If you run out of Stamina Points while you're at 0 Hit Points, you die.
+When you have 0 Hit Points and at least 1 Stamina Point, you are Dying, hanging onto life by a thread. At the start of each of your turns, you make a Vitality check. If you succeed, you are no longer Dying. After a Failure, you lose 1 Stamina Point. A Critical Success brings you back to 1 Hit Point. A Critical Failure causes you to lose 2 Stamina Points. A Success with a Cost counts will stabilize you, but you still lose 1 Stamina Point. Whenever you take damage while you're at 0 hit points, you lose 1 Stamina Point. If you run out of Stamina Points while you're at 0 Hit Points, you die.
 
 # Example Builds
 The following are examples for legal, optimized builds.
