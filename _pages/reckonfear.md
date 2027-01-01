@@ -339,9 +339,9 @@ The following is a list of Incantations. You can't cast the same Incantation two
 
 **Arcane Missile.** Make an attack against a creature you can see within range. On a hit, that creature takes 3dY Puncture damage where Y is the largest even number that is equal to or lower than your Intuition Value. On a Success with a Cost, it takes half damage.
 
-**Befuddle.** A creature you can see within range is confused, and spends its next action doing nothing.
+**Befuddle.** A creature you can see within range is confused, and spends its next action doing nothing. On a Success with a Cost, it can use its next action to do anything it normally can except attacking.
 
-**Blink.** As a Sleight, you translocate to an unoccupied space you can see within range. The DT of the next attack you make this turn is reduced by 2 (to a minimum of 2) unless you use your movement.
+**Blink.** As a Sleight, you translocate to an unoccupied space you can see within range. The DT of the next attack you make this turn is reduced by 2 (to a minimum of 2) unless you use your movement beforehand.
 
 **Fire Bolt.** Make an attack against a creature you can see within range. On a hit, that creature takes 3d6 Fire damage and starts Burning. On a Success with a Cost, it takes half damage only. On a Critical Failure, you take 1d4 Fire damage.
 
