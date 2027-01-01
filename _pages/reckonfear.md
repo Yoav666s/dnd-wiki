@@ -376,7 +376,7 @@ The following is a list of Sorceries. You can't cast a Sorcery if you cast a non
 
 **Heal.** A creature you can see within range regains missing Hit Points until it's back to full. You can also target yourself.
 
-**Greater Invisibility.** As a Sleight, you become Invisible until you attack or cast a spell. For 1 minute, you can use a Sleight to regain this invisibility.
+**Greater Invisibility.** You become Invisible until you attack or cast a spell. For 1 minute, you can use an Action to regain this invisibility.
 
 **Mind Control.** A creature you can see within range bends to your will and obeys your mental commands for 1 minute. You repeat the contested Magic check whenever it takes damage, ending the effect on a Failure or Success with a Cost.
 
@@ -454,8 +454,8 @@ Most people in the Reckonfear universe don't wear armor in their daily life. How
 | Category | DR Bonus | Requirements | Penalties | Examples |
 | :---: | :---: | :---: | :---: | :---: |
 | Light Armor | 2 | 8 Agility | - | Leather |
-| Medium Armor | 3 | 8 Resilience | +2 DT for Channeling, Endurance, Magic, and Stealth checks | Mail, scale |
-| Heavy Armor | 4 | 8 Strength, 8 Resilience | +4 DT for Channeling, Endurance, Magic, and Stealth checks | Plate |
+| Medium Armor | 3 | 8 Resilience | +2 DT for Channelling, Endurance, Magic, and Stealth checks | Mail, scale |
+| Heavy Armor | 4 | 8 Strength, 8 Resilience | +4 DT for Channelling, Endurance, Magic, and Stealth checks | Plate |
 
 **Maximum Increase.** A piece of armor cannot increase your DR or DTs to be higher than 12.
 
