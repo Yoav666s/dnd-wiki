@@ -305,9 +305,11 @@ The following is a list of Jinxes.
 
 **Barrier.** As a Sleight, you create a barrier of arcane energy to protect a creature you can see within range (or yourself). The creature's DR is increased by your Intuition Modifier (to a maximum of 12) until the end of its next turn.
 
-**Chill.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d8 Frost damage and the DT of the next attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a success with a cost, it takes half damage only. Alternatively, you cause a layer of frost to engulf a small object you can see within range as a sleight. If you chill a melee weapon in this way, it deals an additional 1d8 Frost damage on the next attack made with it until the end of your next turn.
+**Chill.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d8 Frost damage and the DT of the next attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a success with a cost, it takes half damage only. Alternatively, you cause a layer of frost to engulf a small object you can see within range as a Sleight. If you chill a melee weapon in this way, it deals an additional 1d8 Frost damage on the next attack made with it until the end of your next turn.
 
 **Crackle.** Make an attack against a creature you can see within range. On a hit, a creature takes 1d12 Lightning damage. On a success with a cost, it takes half damage. On a critical failure, you take 1d4 Lightning damage. Alternatively, you power or fry a machine that relies on electricity with a successful Magic check (DT determined by the Reckoner).
+
+**Drain.** A creature you can see within range takes 1d6 Withering damage and you regain half as many hit points (rounded down). On a success with a cost, it takes half damage only.
 
 **Fire Play.** As a Sleight, you light or snuff out a flame within range, such as that of a candle or a gaslamp. You can also extinguish a flame on a Burning creature within range. Alternatively, you can produce a flame in one or more of your free hands. While you hold a flame, you can hurl one or more flames at a creature within range as an action, extinguishing it from your hand. Make an attack against a creature of your choice for each flame you're hurling. On a hit, a creature takes 1d6 Fire damage and starts burning. On a success with a cost, it takes half damage only. On a critical failure, you take 1d4 Fire damage.
 
@@ -323,7 +325,7 @@ The following is a list of Jinxes.
 
 **Puff of Smoke.** You create a puff of smoke that fills a sphere centered on you with a radius equal to your Spell Range. The smoke disperses at the start of your next turn. Every creature (including you) that enters the area or starts its turn there must succeed an Awareness check contested by your Magic or become Blinded until the smoke is gone or it exits the area.
 
-**Snatch/Stow.** As a Sleight, you translocate a small object you can see within range that isn't being worn or carried by another creature to one of your free hands. Alternatively, as a sleight, you translocate a small object you're holding to a pocket, satchel, or somewhere else on your person.
+**Snatch/Stow.** As a Sleight, you translocate a small object you can see within range that isn't being worn or carried by another creature to one of your free hands. Alternatively, as a Sleight, you translocate a small object you're holding to a pocket, satchel, or somewhere else on your person.
 
 **Stumble.** As a Sleight, you cause a creature you can see within range to stumble as it walks or runs, halving its movement Speed until the end of its next turn (rounded down).
 
@@ -342,7 +344,7 @@ The following is a list of Incantations. You can't cast the same Incantation two
 
 **Frostbite.** A layer of frost forms around a creature you can see within range. The target takes 2d8 Frost damage and the DT of every attack it makes is increased by 2 (to a maximum of 12) until the end of its next turn. On a success with a cost, it takes half damage only.
 
-**Leech.** A creature you can see within range takes Xd4 Withering damage and you regain half as many hit points (rounded down), where X is your Intuition modifier. On a success with a cost, it takes half damage only.
+**Leech.** A creature you can see within range takes Xd6 Withering damage and you regain half as many hit points (rounded down), where X is your Intuition modifier. On a success with a cost, it takes half damage only.
 
 **Propel.** You propel a small object within range to hit a target. Make an attack against a creature or object you can see within range. On a hit, both the target and the propelled object take 2d12 Blunt damage.
 
